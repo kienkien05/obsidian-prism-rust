@@ -40,11 +40,12 @@
   };
   const convLv = () => { if (isF(isConvAllowed) && !isConvAllowed()) return 'off'; if (isF(getConvLevel)) { const v = getConvLevel(); return v === true || v === 'true' || v === 'on' ? 'medium' : v === 'subtle' || v === 'medium' || v === 'full' ? v : 'off'; } return isF(isConvAllowed) && isConvAllowed() ? 'medium' : 'off'; };
 
+  const isHomeVis = (h) => !!(h && !h.hidden && ga(h, 'aria-hidden') !== 'true' && h.style?.display !== 'none' && h.style?.visibility !== 'hidden' && !h.closest?.('[hidden],.hidden,[aria-hidden="true"]') && (!isF(h.checkVisibility) || h.checkVisibility()));
   function resolveTarget() {
     const d = docOf();
     if (!d) return null;
     const home = d.querySelector('.agy-home');
-    if (home) { const wf = fAll(), wg = gAll(); return wf || wg ? { mode: 'home', root: home, level: 'off', wf, wg } : null; }
+    if (isHomeVis(home)) { const wf = fAll(), wg = gAll(); return wf || wg ? { mode: 'home', root: home, level: 'off', wf, wg } : null; }
     const lv = convLv();
     if (lv === 'off' || isCB(true) || !isF(d.querySelectorAll)) return null;
     const vs = Array.from(d.querySelectorAll('[data-testid="conversation-view"]')).filter((v) => !v.hidden && v.style?.display !== 'none' && v.style?.visibility !== 'hidden' && !v.closest?.('[data-testid="subagent-tab-conversation"]'));

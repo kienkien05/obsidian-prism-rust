@@ -1,3 +1,9 @@
+// >>> rust-anything: utils-rs is on. `rust-anything disable ../../rust/utils-rs` removes this block.
+// @ts-ignore
+const __rustAnything_utils_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_UTILS !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/utils-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_utils_rs) { normalizeServiceLocale = __rustAnything_utils_rs.normalizeServiceLocale; detectSystemServiceLocale = __rustAnything_utils_rs.detectSystemServiceLocale; formatTemplate = __rustAnything_utils_rs.formatTemplate }
+// <<< rust-anything: utils-rs
 // 后端服务、Daemon、Sidecar 与 CLI 共享语言解析与模板格式化引擎（L0 纯 CJS，零内部依赖）
 'use strict';
 

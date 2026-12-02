@@ -1,3 +1,9 @@
+// >>> rust-anything: channels-rs is on. `rust-anything disable ../../rust/channels-rs` removes this block.
+// @ts-ignore
+const __rustAnything_channels_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_CHANNELS !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/channels-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_channels_rs) { isSafeV2SidebarClientSource = __rustAnything_channels_rs.isSafeV2SidebarClientSource }
+// <<< rust-anything: channels-rs
 // 核心独立通道构建器：通道 2（Omni Viewer）、通道 3（Sidebar Studio）、通道 6（Inline Diff）
 'use strict';
 

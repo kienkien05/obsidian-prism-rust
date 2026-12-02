@@ -1,3 +1,9 @@
+// >>> rust-anything: security-rs is on. `rust-anything disable ../../rust/security-rs` removes this block.
+// @ts-ignore
+const __rustAnything_security_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_SECURITY !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(import.meta.dirname, "../../rust/security-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_security_rs) { resolveWindowsWatcherExePath = __rustAnything_security_rs.resolveWindowsWatcherExePath; decodeBase64Utf8Path = __rustAnything_security_rs.decodeBase64Utf8Path }
+// <<< rust-anything: security-rs
 // Windows 原生纯编译文件/目录选择器定位与安全调用辅助（零 PowerShell / 零 EncodedCommand / 零 Add-Type）
 import fs from 'node:fs';
 import os from 'node:os';

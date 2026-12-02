@@ -1,0 +1,757 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/platform/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "platform-rs",
+  "exports": [
+    {
+      "name": "isElectronHostBinaryPath",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 22,
+      "params": [
+        {
+          "name": "rawPath",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalizeLoopbackPort",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 65,
+      "params": [
+        {
+          "name": "rawPort",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isAntigravityCdpVersionInfo",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 83,
+      "params": [
+        {
+          "name": "info",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "port",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isProtectedUserPath",
+      "file": "src/platform/install-manifest.cjs",
+      "line": 77,
+      "params": [
+        {
+          "name": "relPath",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "protectedPaths",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "mergeProtectedUserPaths",
+      "file": "src/platform/install-manifest.cjs",
+      "line": 90,
+      "params": [
+        {
+          "name": "extraProtectedPaths",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "classifyObsoleteCandidate",
+      "file": "src/platform/install-manifest.cjs",
+      "line": 102,
+      "params": [
+        {
+          "name": "relPath",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "protectedPaths",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "matchesExpectedDaemonSignature",
+      "file": "src/platform/process-probe.cjs",
+      "line": 86,
+      "params": [
+        {
+          "name": "imageName",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "commandLine",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        },
+        {
+          "name": "opts",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseWindowsTasklistCsv",
+      "file": "src/platform/process-probe.cjs",
+      "line": 120,
+      "params": [
+        {
+          "name": "csvText",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalizeMacAppBundlePath",
+      "file": "src/platform/relaunch-helper.cjs",
+      "line": 225,
+      "params": [
+        {
+          "name": "rawPath",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "hasRemoteDebuggingPortSwitch",
+      "file": "src/platform/shortcut-flags.cjs",
+      "line": 12,
+      "params": [
+        {
+          "name": "commandLine",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "appendCdpFlagToArguments",
+      "file": "src/platform/shortcut-flags.cjs",
+      "line": 33,
+      "params": [
+        {
+          "name": "rawArgs",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "stripCdpFlagFromArguments",
+      "file": "src/platform/shortcut-flags.cjs",
+      "line": 46,
+      "params": [
+        {
+          "name": "rawArgs",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isAntigravityShortcutTarget",
+      "file": "src/platform/shortcut-flags.cjs",
+      "line": 89,
+      "params": [
+        {
+          "name": "targetPath",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isAntigravityLinuxTarget",
+      "file": "src/platform/shortcut-flags.cjs",
+      "line": 98,
+      "params": [
+        {
+          "name": "targetPath",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isMainAntigravityProcessSignature",
+      "file": "src/platform/shortcut-flags.cjs",
+      "line": 121,
+      "params": [
+        {
+          "name": "imageName",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "commandLine",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseRegQueryValue",
+      "file": "src/platform/win-lnk.cjs",
+      "line": 438,
+      "params": [
+        {
+          "name": "output",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "valueName",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "decodeRegQueryPath",
+      "file": "src/platform/win-lnk.cjs",
+      "line": 454,
+      "reason": "takes existsSyncFn callback and gb18030 TextDecoder fallback"
+    },
+    {
+      "name": "resolveWindowsDetachedNodeRuntime",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 31,
+      "reason": "kept on request"
+    },
+    {
+      "name": "readPortFromCustomOrDefaultFile",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 70,
+      "reason": "kept on request"
+    },
+    {
+      "name": "probeLoopbackCdpVersionAsync",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 101,
+      "reason": "kept on request"
+    },
+    {
+      "name": "probeLoopbackCdpVersionSync",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 124,
+      "reason": "kept on request"
+    },
+    {
+      "name": "resolveInstalledAntigravityExeWin",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 169,
+      "reason": "kept on request"
+    },
+    {
+      "name": "extractPosixCommandExecutable",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 269,
+      "reason": "kept on request"
+    },
+    {
+      "name": "parseAppImageFromProcEnviron",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 300,
+      "reason": "kept on request"
+    },
+    {
+      "name": "parsePosixPsHostCandidates",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 313,
+      "reason": "kept on request"
+    },
+    {
+      "name": "getRelaunchPromptStatePaths",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 407,
+      "reason": "kept on request"
+    },
+    {
+      "name": "hasRelaunchBeenPromptedForHost",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 439,
+      "reason": "kept on request"
+    },
+    {
+      "name": "recordRelaunchPromptState",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 479,
+      "reason": "kept on request"
+    },
+    {
+      "name": "createHostRelaunch",
+      "file": "src/platform/host-relaunch.cjs",
+      "line": 520,
+      "reason": "kept on request"
+    },
+    {
+      "name": "computeBufferSha256",
+      "file": "src/platform/install-manifest.cjs",
+      "line": 59,
+      "reason": "kept on request"
+    },
+    {
+      "name": "computeFileSha256",
+      "file": "src/platform/install-manifest.cjs",
+      "line": 64,
+      "reason": "kept on request"
+    },
+    {
+      "name": "buildInstallManifest",
+      "file": "src/platform/install-manifest.cjs",
+      "line": 110,
+      "reason": "kept on request"
+    },
+    {
+      "name": "readInstallManifestFromDir",
+      "file": "src/platform/install-manifest.cjs",
+      "line": 163,
+      "reason": "kept on request"
+    },
+    {
+      "name": "applyManifestAtomicUpgrade",
+      "file": "src/platform/install-manifest.cjs",
+      "line": 274,
+      "reason": "kept on request"
+    },
+    {
+      "name": "getDefaultLinuxDesktopDirs",
+      "file": "src/platform/linux-desktop.cjs",
+      "line": 26,
+      "reason": "kept on request"
+    },
+    {
+      "name": "tokenizeDesktopExec",
+      "file": "src/platform/linux-desktop.cjs",
+      "line": 49,
+      "reason": "kept on request"
+    },
+    {
+      "name": "extractDesktopExecTarget",
+      "file": "src/platform/linux-desktop.cjs",
+      "line": 105,
+      "reason": "kept on request"
+    },
+    {
+      "name": "patchDesktopExecLine",
+      "file": "src/platform/linux-desktop.cjs",
+      "line": 134,
+      "reason": "kept on request"
+    },
+    {
+      "name": "stripDesktopExecLine",
+      "file": "src/platform/linux-desktop.cjs",
+      "line": 160,
+      "reason": "kept on request"
+    },
+    {
+      "name": "readDesktopShadowMarker",
+      "file": "src/platform/linux-desktop.cjs",
+      "line": 181,
+      "reason": "kept on request"
+    },
+    {
+      "name": "isManagedPrismDesktopContent",
+      "file": "src/platform/linux-desktop.cjs",
+      "line": 193,
+      "reason": "kept on request"
+    },
+    {
+      "name": "patchDesktopEntryContent",
+      "file": "src/platform/linux-desktop.cjs",
+      "line": 198,
+      "reason": "kept on request"
+    },
+    {
+      "name": "stripDesktopEntryContent",
+      "file": "src/platform/linux-desktop.cjs",
+      "line": 245,
+      "reason": "kept on request"
+    },
+    {
+      "name": "ensureLinuxDesktopShortcutsCdpFlag",
+      "file": "src/platform/linux-desktop.cjs",
+      "line": 307,
+      "reason": "kept on request"
+    },
+    {
+      "name": "restoreLinuxDesktopShortcutsCdpFlag",
+      "file": "src/platform/linux-desktop.cjs",
+      "line": 439,
+      "reason": "kept on request"
+    },
+    {
+      "name": "readLinuxGoMemLimitFromEnvD",
+      "file": "src/platform/linux-desktop.cjs",
+      "line": 540,
+      "reason": "kept on request"
+    },
+    {
+      "name": "createLocaleDialog",
+      "file": "src/platform/locale-dialog.cjs",
+      "line": 37,
+      "reason": "kept on request"
+    },
+    {
+      "name": "isPidAlive",
+      "file": "src/platform/process-probe.cjs",
+      "line": 12,
+      "reason": "kept on request"
+    },
+    {
+      "name": "spawnBreakawayNodeProcess",
+      "file": "src/platform/process-probe.cjs",
+      "line": 26,
+      "reason": "kept on request"
+    },
+    {
+      "name": "readPort",
+      "file": "src/platform/process-probe.cjs",
+      "line": 55,
+      "reason": "kept on request"
+    },
+    {
+      "name": "readPidFromLockFile",
+      "file": "src/platform/process-probe.cjs",
+      "line": 67,
+      "reason": "kept on request"
+    },
+    {
+      "name": "inspectProcessSync",
+      "file": "src/platform/process-probe.cjs",
+      "line": 174,
+      "reason": "kept on request"
+    },
+    {
+      "name": "createProcessProbe",
+      "file": "src/platform/process-probe.cjs",
+      "line": 313,
+      "reason": "kept on request"
+    },
+    {
+      "name": "getAntigravityAppStoragePath",
+      "file": "src/platform/relaunch-helper.cjs",
+      "line": 37,
+      "reason": "kept on request"
+    },
+    {
+      "name": "suspendAntigravityRunInBackground",
+      "file": "src/platform/relaunch-helper.cjs",
+      "line": 48,
+      "reason": "kept on request"
+    },
+    {
+      "name": "restoreAntigravityRunInBackground",
+      "file": "src/platform/relaunch-helper.cjs",
+      "line": 81,
+      "reason": "kept on request"
+    },
+    {
+      "name": "requestLoopbackCdpBrowserClose",
+      "file": "src/platform/relaunch-helper.cjs",
+      "line": 138,
+      "reason": "kept on request"
+    },
+    {
+      "name": "createRelaunchHelper",
+      "file": "src/platform/relaunch-helper.cjs",
+      "line": 320,
+      "reason": "kept on request"
+    },
+    {
+      "name": "clearCdpRequireCache",
+      "file": "src/platform/repo-sync.cjs",
+      "line": 56,
+      "reason": "kept on request"
+    },
+    {
+      "name": "copyUpdatedRuntimeFromRepo",
+      "file": "src/platform/repo-sync.cjs",
+      "line": 295,
+      "reason": "kept on request"
+    },
+    {
+      "name": "cleanupObsoletePathsInDir",
+      "file": "src/platform/repo-sync.cjs",
+      "line": 444,
+      "reason": "kept on request"
+    },
+    {
+      "name": "hasUserOwnedAssetsInDir",
+      "file": "src/platform/repo-sync.cjs",
+      "line": 474,
+      "reason": "kept on request"
+    },
+    {
+      "name": "removeManagedFilesKeepingUserAssets",
+      "file": "src/platform/repo-sync.cjs",
+      "line": 489,
+      "reason": "kept on request"
+    },
+    {
+      "name": "syncPluginDirWithManifest",
+      "file": "src/platform/repo-sync.cjs",
+      "line": 510,
+      "reason": "kept on request"
+    },
+    {
+      "name": "resolvePendingRestoreMarkerPath",
+      "file": "src/platform/run-in-bg-recovery.cjs",
+      "line": 73,
+      "reason": "kept on request"
+    },
+    {
+      "name": "writePendingRunInBgRestoreMarker",
+      "file": "src/platform/run-in-bg-recovery.cjs",
+      "line": 84,
+      "reason": "kept on request"
+    },
+    {
+      "name": "clearPendingRunInBgRestoreMarker",
+      "file": "src/platform/run-in-bg-recovery.cjs",
+      "line": 99,
+      "reason": "kept on request"
+    },
+    {
+      "name": "recoverPendingRunInBgRestoreFromMarker",
+      "file": "src/platform/run-in-bg-recovery.cjs",
+      "line": 114,
+      "reason": "kept on request"
+    },
+    {
+      "name": "recoverPendingForDaemonBoot",
+      "file": "src/platform/run-in-bg-recovery.cjs",
+      "line": 203,
+      "reason": "kept on request"
+    },
+    {
+      "name": "readPatchedShortcutsRecord",
+      "file": "src/platform/shortcut-flags.cjs",
+      "line": 163,
+      "reason": "kept on request"
+    },
+    {
+      "name": "writePatchedShortcutsRecord",
+      "file": "src/platform/shortcut-flags.cjs",
+      "line": 176,
+      "reason": "kept on request"
+    },
+    {
+      "name": "ensureAntigravityShortcutsCdpFlagAsync",
+      "file": "src/platform/shortcut-guard.cjs",
+      "line": 24,
+      "reason": "kept on request"
+    },
+    {
+      "name": "ensureAntigravityShortcutsCdpFlag",
+      "file": "src/platform/shortcut-guard.cjs",
+      "line": 79,
+      "reason": "kept on request"
+    },
+    {
+      "name": "restoreAntigravityShortcutsCdpFlag",
+      "file": "src/platform/shortcut-guard.cjs",
+      "line": 134,
+      "reason": "kept on request"
+    },
+    {
+      "name": "parseWindowsLnkBuffer",
+      "file": "src/platform/win-lnk.cjs",
+      "line": 215,
+      "reason": "kept on request"
+    },
+    {
+      "name": "updateWindowsLnkArguments",
+      "file": "src/platform/win-lnk.cjs",
+      "line": 372,
+      "reason": "kept on request"
+    },
+    {
+      "name": "readWindowsLnkFileSync",
+      "file": "src/platform/win-lnk.cjs",
+      "line": 403,
+      "reason": "kept on request"
+    },
+    {
+      "name": "writeWindowsLnkArgumentsSync",
+      "file": "src/platform/win-lnk.cjs",
+      "line": 415,
+      "reason": "kept on request"
+    },
+    {
+      "name": "getDefaultWindowsShortcutDirs",
+      "file": "src/platform/win-lnk.cjs",
+      "line": 637,
+      "reason": "kept on request"
+    },
+    {
+      "name": "getDefaultWindowsShortcutDirsAsync",
+      "file": "src/platform/win-lnk.cjs",
+      "line": 641,
+      "reason": "kept on request"
+    },
+    {
+      "name": "collectWindowsLnkFilesSync",
+      "file": "src/platform/win-lnk.cjs",
+      "line": 645,
+      "reason": "kept on request"
+    },
+    {
+      "name": "runWindowsShortcutAdapter",
+      "file": "src/platform/win-lnk.cjs",
+      "line": 705,
+      "reason": "kept on request"
+    },
+    {
+      "name": "runWindowsShortcutAdapterAsync",
+      "file": "src/platform/win-lnk.cjs",
+      "line": 742,
+      "reason": "kept on request"
+    },
+    {
+      "name": "_resetWindowsShellDesktopCacheForTest",
+      "file": "src/platform/win-lnk.cjs",
+      "line": 428,
+      "reason": "kept on request"
+    },
+    {
+      "name": "_setWindowsRegExecForTest",
+      "file": "src/platform/win-lnk.cjs",
+      "line": 433,
+      "reason": "kept on request"
+    }
+  ]
+}

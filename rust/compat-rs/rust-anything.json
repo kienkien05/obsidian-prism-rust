@@ -1,0 +1,43 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/compat/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "compat-rs",
+  "exports": [
+    {
+      "name": "buildLiveProbeExpression",
+      "file": "src/compat/host-selectors.cjs",
+      "line": 195,
+      "params": [
+        {
+          "name": "contracts",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        },
+        {
+          "name": "opts",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "evaluateSelectorsInDoc",
+      "file": "src/compat/host-selectors.cjs",
+      "line": 143,
+      "reason": "takes live DOM Document with querySelectorAll"
+    }
+  ]
+}

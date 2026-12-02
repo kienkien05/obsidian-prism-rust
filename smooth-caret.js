@@ -12,6 +12,8 @@
   const A_VIS = 'data-ag-cs-caret-visible';
   const A_TYP = 'data-ag-cs-caret-typing';
   const S_CARET = '.ag-cs-smooth-caret';
+  const S_PART = '.ag-cs-caret-particles';
+  const MAX_PARTICLES = 72;
   const M = Math;
   const isFn = (v) => typeof v === 'function';
   const isNum = (v) => typeof v === 'number';
@@ -44,14 +46,149 @@
     return +(M.round(v * d) / d).toFixed(3);
   }
 
-  function createSmoothCaretController({ isDestroyed, isEnabled, setAttrIfChanged, runGuardedMut }) {
+  function createSmoothCaretController({ isDestroyed, isEnabled, isParticlesAllowed, setAttrIfChanged, runGuardedMut }) {
     let tm = null, raf = 0, blinkAt = 0;
-    let pTyp = false, pRef = false, pScr = false;
+    let pTyp = false, pRef = false, pScr = false, pendingBurst = '';
     let mEpoch = 1, sEpoch = 1, edList = [], scanAt = 0;
+    let pCv = null, pCtx = null, pRaf = 0, pLastAt = 0, pW = 0, pH = 0, pDpr = 1, pVis = false;
+    let palCache = null, palEpoch = -1, pCount = 0, lastCaretBox = null;
+    const pPool = Array.from({ length: MAX_PARTICLES }, () => ({ x: 0, y: 0, vx: 0, vy: 0, floorY: 0, sz: 2, life: 0, maxLife: 0, rot: 0, vrot: 0, c: '#8AB4F8', del: 0, bounced: 0 }));
     const mCache = newWM(), prevSt = newWM(), cNode = newWM(), sigCache = newWM();
     let eCache = newWM();
     const isDead = () => isDestroyed() || !isEnabled();
+    const canParticles = () => !isDead() && (!isFn(isParticlesAllowed) || !!isParticlesAllowed());
     const cAF = () => { if (raf && typeof cancelAnimationFrame === 'function') { cancelAnimationFrame(raf); raf = 0; } };
+    const cpAF = () => { if (pRaf && typeof cancelAnimationFrame === 'function') { cancelAnimationFrame(pRaf); pRaf = 0; } };
+    const setPVis = (on) => {
+      if (!pCv || pVis === !!on) return;
+      pVis = !!on;
+      if (pCv.style) pCv.style.display = pVis ? 'block' : 'none';
+    };
+
+    function samplePalette(doc) {
+      if (palCache && palEpoch === mEpoch) return palCache;
+      palEpoch = mEpoch;
+      const de = doc?.documentElement;
+      const cs = de && isFn(getComputedStyle) ? getComputedStyle(de) : null;
+      const pick = (k, fb) => { const v = cs?.getPropertyValue?.(k)?.trim(); return v || fb; };
+      const prim = pick('--primary', '#669DF6'), acc = pick('--ag-cs-accent', prim);
+      const cob = pick('--ag-prism-cobalt', prim), iris = pick('--ag-prism-iris', acc);
+      const amb = pick('--ag-prism-amber', '#F2B84B'), cor = pick('--ag-prism-coral', amb);
+      const fg = pick('--foreground', '#E2E8F0');
+      return (palCache = { type: [prim, acc, cob, iris, fg], del: [cor, amb, acc, prim, fg] });
+    }
+
+    function ensureParticleCtx(doc) {
+      const de = doc?.documentElement;
+      if (!de || !isFn(doc.createElement)) return null;
+      if (!pCv || pCv.parentNode !== de) {
+        pCv = doc.querySelector?.(S_PART) || null;
+        if (!pCv) {
+          pCv = doc.createElement('canvas');
+          pCv.className = S_PART.slice(1);
+          pCv.setAttribute('aria-hidden', 'true');
+          pCv.setAttribute('data-ag-no-i18n', '');
+          pCv.style.cssText = 'position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:2147483640;display:none;';
+          de.appendChild(pCv);
+          pVis = false;
+        }
+        pCtx = isFn(pCv.getContext) ? pCv.getContext('2d', { alpha: true, desynchronized: true }) || pCv.getContext('2d') : null;
+      }
+      if (!pCtx) return null;
+      const w = (typeof window < 'u' && window.innerWidth) || 0, h = (typeof window < 'u' && window.innerHeight) || 0;
+      const dpr = M.min(2, M.max(1, (typeof window < 'u' && +window.devicePixelRatio) || 1));
+      if (w > 0 && h > 0 && (pW !== w || pH !== h || pDpr !== dpr)) {
+        pW = w; pH = h; pDpr = dpr;
+        pCv.width = M.round(w * dpr); pCv.height = M.round(h * dpr);
+      }
+      return pW > 0 && pH > 0 ? pCtx : null;
+    }
+
+    function stepParticles(now) {
+      pRaf = 0;
+      const doc = getDoc();
+      if (!canParticles() || !pCount || !doc) {
+        pCount = 0;
+        if (pCtx && pW > 0 && pH > 0) { pCtx.setTransform(1, 0, 0, 1, 0, 0); pCtx.clearRect(0, 0, pCv.width, pCv.height); }
+        setPVis(false);
+        return;
+      }
+      const ctx = ensureParticleCtx(doc);
+      if (!ctx) { pCount = 0; return; }
+      const dt = pLastAt ? M.min(0.036, M.max(0.004, (now - pLastAt) / 1000)) : 0.008;
+      pLastAt = now;
+      ctx.setTransform(pDpr, 0, 0, pDpr, 0, 0);
+      ctx.clearRect(0, 0, pW, pH);
+      let alive = 0;
+      for (let i = 0; i < pCount; i++) {
+        const pt = pPool[i];
+        pt.life -= dt;
+        if (pt.life <= 0) continue;
+        const g = pt.del ? 640 : 520;
+        pt.vy += g * dt;
+        pt.vx *= pt.del ? 0.985 : 0.98;
+        pt.x += pt.vx * dt;
+        pt.y += pt.vy * dt;
+        pt.rot += pt.vrot * dt;
+        if (pt.y >= pt.floorY && pt.vy > 0) {
+          pt.y = pt.floorY;
+          pt.vy = -pt.vy * (pt.bounced ? 0.34 : pt.del ? 0.52 : 0.44);
+          pt.vx *= 0.84;
+          pt.bounced = 1;
+        }
+        const a = M.max(0, M.min(1, pt.life / pt.maxLife));
+        const r = pt.sz * (0.45 + 0.55 * a);
+        ctx.save();
+        ctx.globalAlpha = a * (pt.del ? 0.94 : 0.82);
+        ctx.fillStyle = pt.c;
+        ctx.translate(pt.x, pt.y);
+        ctx.rotate(pt.rot);
+        ctx.fillRect(-r, -r, r * 2, r * 2);
+        ctx.restore();
+        if (alive !== i) {
+          const tmp = pPool[alive];
+          pPool[alive] = pt;
+          pPool[i] = tmp;
+        }
+        alive++;
+      }
+      ctx.globalAlpha = 1;
+      pCount = alive;
+      if (pCount > 0) pRaf = rAF(stepParticles);
+      else { pLastAt = 0; setPVis(false); }
+    }
+
+    function spawnBurst(doc, x, y, h, kind) {
+      if (!canParticles() || !isFinite(x) || !isFinite(y)) return;
+      if (!ensureParticleCtx(doc)) return;
+      setPVis(true);
+      const isDel = kind === 'delete';
+      const pal = samplePalette(doc)[isDel ? 'del' : 'type'];
+      const n = isDel ? 8 : 4;
+      const baseY = y + M.max(8, h * 0.55), floorY = y + M.max(14, h) + 3;
+      for (let i = 0; i < n; i++) {
+        const slot = pCount < MAX_PARTICLES ? pPool[pCount++] : pPool[i % MAX_PARTICLES];
+        const ang = (isDel ? -1.57 + (M.random() - 0.5) * 2.3 : -1.57 + (M.random() - 0.5) * 1.7);
+        const spd = isDel ? 125 + M.random() * 145 : 75 + M.random() * 95;
+        slot.x = x + (M.random() - 0.5) * (isDel ? 8 : 4);
+        slot.y = baseY + (M.random() - 0.5) * 6;
+        slot.vx = M.cos(ang) * spd;
+        slot.vy = M.sin(ang) * spd - (isDel ? 32 : 12);
+        slot.floorY = floorY;
+        slot.sz = isDel ? 1.8 + M.random() * 1.9 : 1.4 + M.random() * 1.4;
+        slot.maxLife = slot.life = isDel ? 0.34 + M.random() * 0.24 : 0.24 + M.random() * 0.16;
+        slot.rot = M.random() * 6.28;
+        slot.vrot = (M.random() - 0.5) * (isDel ? 14 : 9);
+        slot.c = pal[(M.random() * pal.length) | 0];
+        slot.del = isDel ? 1 : 0;
+        slot.bounced = 0;
+      }
+      if (!pRaf) {
+        pLastAt = 0;
+        const nowTs = typeof performance < 'u' && isFn(performance.now) ? performance.now() : Date.now();
+        stepParticles(nowTs);
+      }
+    }
 
     const isQuickEmpty = (ed, fn) => {
       const ch = ed.children, cns = ed.childNodes;
@@ -92,13 +229,16 @@
     function teardown() {
       if (tm) { clearTimeout(tm); tm = null; }
       cAF();
-      blinkAt = scanAt = 0;
-      pTyp = pRef = pScr = false;
+      cpAF();
+      blinkAt = scanAt = pCount = pLastAt = pW = pH = 0;
+      pTyp = pRef = pScr = pVis = false; pendingBurst = '';
+      pCv = pCtx = palCache = lastCaretBox = null;
       edList = [];
       const doc = getDoc();
       if (!doc) return;
-      doc.querySelectorAll(S_CARET).forEach((n) => n.remove());
-      for (const a of [A_CARET, A_HOST]) doc.querySelectorAll(`[${a}]`).forEach((n) => n.removeAttribute(a));
+      doc.querySelectorAll?.(S_CARET)?.forEach?.((n) => n.remove());
+      doc.querySelectorAll?.(S_PART)?.forEach?.((n) => n.remove());
+      for (const a of [A_CARET, A_HOST]) doc.querySelectorAll?.(`[${a}]`)?.forEach?.((n) => n.removeAttribute(a));
     }
 
     function bumpMetricsEpoch() { mEpoch += 1; scanAt = 0; eCache = newWM(); }
@@ -284,10 +424,11 @@
       return list;
     }
 
-    function applyMutations(snapList, isTyping) {
+    function applyMutations(snapList, isTyping, burstKind = '') {
       if (isDead()) { teardown(); return; }
       const doc = getDoc();
       if (!snapList?.length || !doc) return;
+      let burstAnchor = null;
       runGuardedMut(() => {
         const dpr = (typeof window < 'u' && +window.devicePixelRatio) || 1;
         for (const [ed, host, focused, measured, hostRect, cl, ct, sl, st, empty, scrolledOnly] of snapList) {
@@ -303,6 +444,8 @@
           }
           cNode.set(host, caret);
           if (!focused || !measured?.collapsed || !hostRect) { rmAttr(caret, A_VIS); rmAttr(ed, A_CARET); continue; }
+          lastCaretBox = [measured.left, measured.top, measured.height || 18];
+          if (burstKind) burstAnchor = lastCaretBox;
 
           const x = snapDevicePx(measured.left - hostRect.left - cl + sl, dpr);
           const y = snapDevicePx(measured.top - hostRect.top - ct + st, dpr);
@@ -329,19 +472,27 @@
           }
         }
       });
+      const anchor = burstAnchor || lastCaretBox;
+      if (anchor && burstKind) spawnBurst(doc, anchor[0], anchor[1], anchor[2], burstKind);
     }
 
-    function sync(isTyping, refresh, checkScroll = true) {
+    function sync(isTyping, refresh, checkScroll = true, burstKind = '') {
       if (isDead()) { teardown(); return; }
-      applyMutations(measureSnapshot(refresh, checkScroll), isTyping);
+      const snapList = measureSnapshot(refresh, checkScroll);
+      if (snapList?.length) applyMutations(snapList, isTyping, burstKind);
+      else if (burstKind && lastCaretBox) {
+        const doc = getDoc();
+        if (doc) spawnBurst(doc, lastCaretBox[0], lastCaretBox[1], lastCaretBox[2], burstKind);
+      }
     }
 
-    function queue(isTyping, immediate, refresh, isScroll) {
+    function queue(isTyping, immediate, refresh, isScroll, burstKind = '') {
       if (isDead()) return;
       pTyp ||= !!isTyping; pRef ||= !!refresh; pScr ||= !!isScroll;
-      cAF();
-      const run = () => { const t = pTyp, r = pRef, s = pScr; pTyp = pRef = pScr = false; sync(t, r, s); };
-      immediate ? run() : (raf = rAF(() => { raf = 0; run(); }));
+      if (burstKind === 'delete' || (!pendingBurst && burstKind)) pendingBurst = burstKind;
+      const run = () => { raf = 0; const t = pTyp, r = pRef, s = pScr, b = pendingBurst; pTyp = pRef = pScr = false; pendingBurst = ''; sync(t, r, s, b); };
+      if (immediate) { cAF(); run(); }
+      else if (!raf) { raf = rAF(run) || 0; if (!raf) run(); }
     }
 
     return { teardown, bumpMetricsEpoch, invalidateSelection, measureSnapshot, applyMutations, sync, queue };

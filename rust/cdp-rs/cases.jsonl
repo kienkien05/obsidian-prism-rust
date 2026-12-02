@@ -1,0 +1,36 @@
+{"fn":"isEligibleTarget","args":[true],"ok":false}
+{"fn":"isEligibleTarget","args":[{}],"ok":false}
+{"fn":"isEligibleTarget","args":[0],"ok":false}
+{"fn":"isEligibleTarget","args":[{"a":{"b":"c"}}],"ok":false}
+{"fn":"isEligibleTarget","args":[{"a":"b"}],"ok":false}
+{"fn":"isEligibleTarget","args":[null],"ok":false}
+{"fn":"isEligibleTarget","args":["x"],"ok":false}
+{"fn":"isEligibleTarget","args":[["a",1]],"ok":false}
+{"fn":"isEligibleTarget","args":[[]],"ok":false}
+{"fn":"isEligibleTarget","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"ok":false}
+{"fn":"isEligibleTarget","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"ok":false}
+{"fn":"isEligibleTarget","args":[[3,1,2]],"ok":false}
+{"fn":"redactSensitiveUrl","args":[true],"ok":"true"}
+{"fn":"redactSensitiveUrl","args":[{"a":"b"}],"ok":"[object Object]"}
+{"fn":"redactSensitiveUrl","args":[{"a":{"b":"c"}}],"ok":"[object Object]"}
+{"fn":"redactSensitiveUrl","args":[["a",1]],"ok":"a,1"}
+{"fn":"redactSensitiveUrl","args":["x"],"ok":"x"}
+{"fn":"redactSensitiveUrl","args":[0],"ok":"0"}
+{"fn":"redactSensitiveUrl","args":[{}],"ok":"[object Object]"}
+{"fn":"redactSensitiveUrl","args":[null],"ok":""}
+{"fn":"redactSensitiveUrl","args":[[]],"ok":""}
+{"fn":"redactSensitiveUrl","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"ok":"[object Object]"}
+{"fn":"redactSensitiveUrl","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"ok":"[object Object]"}
+{"fn":"redactSensitiveUrl","args":[[3,1,2]],"ok":"3,1,2"}
+{"fn":"isSwarmSidecarUrl","args":[{"a":{"b":"c"}}],"ok":false}
+{"fn":"isSwarmSidecarUrl","args":[["a",1]],"ok":false}
+{"fn":"isSwarmSidecarUrl","args":[{}],"ok":false}
+{"fn":"isSwarmSidecarUrl","args":["x"],"ok":false}
+{"fn":"isSwarmSidecarUrl","args":[null],"ok":false}
+{"fn":"isSwarmSidecarUrl","args":[[]],"ok":false}
+{"fn":"isSwarmSidecarUrl","args":[true],"ok":false}
+{"fn":"isSwarmSidecarUrl","args":[0],"ok":false}
+{"fn":"isSwarmSidecarUrl","args":[{"a":"b"}],"ok":false}
+{"fn":"isSwarmSidecarUrl","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"ok":false}
+{"fn":"isSwarmSidecarUrl","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"ok":false}
+{"fn":"isSwarmSidecarUrl","args":[[3,1,2]],"ok":false}

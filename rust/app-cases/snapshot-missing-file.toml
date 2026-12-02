@@ -1,0 +1,4 @@
+bin.name = "probe-host-compat"
+args = ["--snapshot", "workbench/does-not-exist.html"]
+status.code = 1
+fs.sandbox = true

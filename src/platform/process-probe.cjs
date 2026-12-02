@@ -1,3 +1,9 @@
+// >>> rust-anything: platform-rs is on. `rust-anything disable ../../rust/platform-rs` removes this block.
+// @ts-ignore
+const __rustAnything_platform_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_PLATFORM !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/platform-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_platform_rs) { matchesExpectedDaemonSignature = __rustAnything_platform_rs.matchesExpectedDaemonSignature; parseWindowsTasklistCsv = __rustAnything_platform_rs.parseWindowsTasklistCsv }
+// <<< rust-anything: platform-rs
 // 跨平台端口读取、锁文件 PID 解析与原生进程探针（零 PowerShell / 零 WMI）
 'use strict';
 

@@ -1,3 +1,9 @@
+// >>> rust-anything: platform-rs is on. `rust-anything disable ../../rust/platform-rs` removes this block.
+// @ts-ignore
+const __rustAnything_platform_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_PLATFORM !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/platform-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_platform_rs) { normalizeMacAppBundlePath = __rustAnything_platform_rs.normalizeMacAppBundlePath }
+// <<< rust-anything: platform-rs
 // 跨平台脱离宿主重启微助手：app_storage.json 3 次重试保护、回环 CDP Browser.close 与 --run-relaunch-task 执行器
 'use strict';
 

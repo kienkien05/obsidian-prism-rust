@@ -1,3 +1,9 @@
+// >>> rust-anything: compiler-rs is on. `rust-anything disable ../../rust/compiler-rs` removes this block.
+// @ts-ignore
+const __rustAnything_compiler_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_COMPILER !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/compiler-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_compiler_rs) { normalizeLangIdNode = __rustAnything_compiler_rs.normalizeLangIdNode }
+// <<< rust-anything: compiler-rs
 // Channel 1 运行时语种切片、增量 configRefresh 模板与主注入壳模板生成器
 'use strict';
 

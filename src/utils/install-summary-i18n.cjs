@@ -1,3 +1,9 @@
+// >>> rust-anything: utils-rs is on. `rust-anything disable ../../rust/utils-rs` removes this block.
+// @ts-ignore
+const __rustAnything_utils_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_UTILS !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/utils-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_utils_rs) { formatInstallSelfCheckSummaryLocalized = __rustAnything_utils_rs.formatInstallSelfCheckSummaryLocalized }
+// <<< rust-anything: utils-rs
 // tools/install-plugin.cjs 自检摘要 9 语格式化器（L0 纯 CJS，支持单语切换与向后兼容双语输出）
 'use strict';
 

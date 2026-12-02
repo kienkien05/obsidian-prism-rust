@@ -1,3 +1,9 @@
+// >>> rust-anything: channels-rs is on. `rust-anything disable ../../rust/channels-rs` removes this block.
+// @ts-ignore
+const __rustAnything_channels_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_CHANNELS !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/channels-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_channels_rs) { resolvePeriodicPickerMode = __rustAnything_channels_rs.resolvePeriodicPickerMode; buildPageHealthProbeExpression = __rustAnything_channels_rs.buildPageHealthProbeExpression }
+// <<< rust-anything: channels-rs
 // 声明式多通道微内核注册表（全仓 17 通道唯一真相源：CHANNEL_REGISTRY / 磁盘缓存格式 / 探针片段 / 打包清单 / 预算报表）
 'use strict';
 

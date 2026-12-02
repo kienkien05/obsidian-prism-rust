@@ -1,3 +1,9 @@
+// >>> rust-anything: platform-rs is on. `rust-anything disable ../../rust/platform-rs` removes this block.
+// @ts-ignore
+const __rustAnything_platform_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_PLATFORM !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/platform-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_platform_rs) { isProtectedUserPath = __rustAnything_platform_rs.isProtectedUserPath; mergeProtectedUserPaths = __rustAnything_platform_rs.mergeProtectedUserPaths; classifyObsoleteCandidate = __rustAnything_platform_rs.classifyObsoleteCandidate }
+// <<< rust-anything: platform-rs
 // Obsidian Prism 统一安装清单（schemaVersion: 2, layoutVersion: 2）与 4 阶段原子事务升级引擎（纯 CJS，兼容 Node 22.0+）
 // 零外部依赖（仅 Node.js >= 22 内置模块），全仓受保护用户路径与清理白名单单一真相源。
 'use strict';

@@ -1,0 +1,115 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/config/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "config-rs",
+  "exports": [
+    {
+      "name": "normalizeMascotConfigValue",
+      "file": "src/config/schema.cjs",
+      "line": 20,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "validateConfigEntry",
+      "file": "src/config/schema.cjs",
+      "line": 152,
+      "params": [
+        {
+          "name": "key",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "value",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isPerformanceModeExplicit",
+      "file": "src/config/schema.cjs",
+      "line": 178,
+      "params": [
+        {
+          "name": "rawConfig",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "wasPerformanceModeAuto",
+      "file": "src/config/schema.cjs",
+      "line": 187,
+      "params": [
+        {
+          "name": "config",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "reconcileConfigAliases",
+      "file": "src/config/schema.cjs",
+      "line": 191,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "createConfigStore",
+      "file": "src/config/store.cjs",
+      "line": 9,
+      "reason": "returns closure methods"
+    }
+  ]
+}

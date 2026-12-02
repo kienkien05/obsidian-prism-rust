@@ -772,25 +772,16 @@ states.push([r, run]);
         const el = convDipEl; convDipEl = null;
         if (!el) return;
         clrAnims();
-        if (isConn(el)) wa(el, [kf(0, 1, .988, .78), K1], 110);
+        if (isConn(el)) wa(el, [kf(0, 1, .988, .82), K1], 75);
         return;
       }
       if (!canGpuMotion() || ga(row, 'data-selected') === 'true') return;
       clrAnims();
-      trackA(wa((convDipEl = row), [K1, kf(0, 1, .988, .78)], 90, SP, 'forwards'));
+      trackA(wa((convDipEl = row), [K1, kf(0, 1, .988, .82)], 60, SP, 'forwards'));
     };
     const prepareConvSwitchExit = (row) => {
-      const c = activeVp(row);
-      if (!c) return;
-      const [w, dr] = c, seq = ++convSwapSeq, y = dr * -22;
+      if (!row || !canGpuMotion() || ga(row, 'data-selected') === 'true') return;
       convDipEl = null; convSwapExitTm = cT(convSwapExitTm); clrAnims();
-      trackA(wa(w, [K1, kf(0, y, 1, .04)], 150, 'cubic-bezier(.4,0,1,1)', 'forwards'));
-      convSwapExitTm = ST(() => {
-        convSwapExitTm = 0;
-        if (seq !== convSwapSeq || isDestroyed()) return;
-        clrAnims();
-        if (isConn(w)) wa(w, [{ opacity: .04 }, K1], 160, 'ease-out');
-      }, 380);
     };
     const triggerSplitTransition = (splitEl, toDual) => {
       clrAnims(splitAnims);
@@ -851,21 +842,20 @@ states.push([r, run]);
           setProp(pill, 'position', 'fixed'); setProp(pill, 'z-index', '38'); setProp(pill, 'pointer-events', 'none');
           for (const k of ['left', 'top', 'width', 'height']) setProp(pill, k, `${M.round(cs[k])}px`);
           ac(portalOf(d), pill);
-          T(() => motionEngine?.glideIndicator?.(pill, fromRect, cs, { durationMs: 240, stiffness: 390, damping: 32, mass: 0.9 }));
-          scheduleTransient(() => pill.remove(), 260);
+          T(() => motionEngine?.glideIndicator?.(pill, fromRect, cs, { durationMs: 160, stiffness: 460, damping: 34, mass: 0.85 }));
+          scheduleTransient(() => pill.remove(), 180);
           if (canGpuMotion()) {
-            const dy = dir === 'down' ? -28 : 28, hs = [];
+            const dy = M.round((dir === 'down' ? -28 : 28) * 0.35);
             for (const vp of targets) {
               const p = peOf(vp), w = p && ga(p, 'data-ag-cs-vp-wrap') === '1' ? p : vp;
-              hs.push(trackA(wa(w, [kf(0, dy, 1, 0), K1], 240, SP, 'backwards')));
+              trackA(wa(w, [kf(0, dy, 1, .92), K1], 95, SP));
             }
-            deferPlay(hs, swapAnims);
           }
         }
         if (isMotionUltra()) {
           for (const vp of targets) {
             sa(vp, 'data-ag-cs-stage-glide', dir);
-            scheduleTransient(() => { if (isConn(vp) && ga(vp, 'data-ag-cs-stage-glide') === dir) ra(vp, 'data-ag-cs-stage-glide'); }, 220);
+            scheduleTransient(() => { if (isConn(vp) && ga(vp, 'data-ag-cs-stage-glide') === dir) ra(vp, 'data-ag-cs-stage-glide'); }, 130);
           }
         }
       }

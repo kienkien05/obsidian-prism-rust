@@ -1,3 +1,9 @@
+// >>> rust-anything: utils-rs is on. `rust-anything disable ../../rust/utils-rs` removes this block.
+// @ts-ignore
+const __rustAnything_utils_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_UTILS !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/utils-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_utils_rs) { sha256Text = __rustAnything_utils_rs.sha256Text; computeHash = __rustAnything_utils_rs.computeHash; serializeJsonForEval = __rustAnything_utils_rs.serializeJsonForEval }
+// <<< rust-anything: utils-rs
 // 叶子安全文件系统、哈希与平台基础常量工具（L0，零内部模块依赖）
 'use strict';
 

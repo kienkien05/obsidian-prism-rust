@@ -1,3 +1,9 @@
+// >>> rust-anything: compiler-rs is on. `rust-anything disable ../../rust/compiler-rs` removes this block.
+// @ts-ignore
+const __rustAnything_compiler_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_COMPILER !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/compiler-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_compiler_rs) { hasLoneUtf16Surrogate = __rustAnything_compiler_rs.hasLoneUtf16Surrogate }
+// <<< rust-anything: compiler-rs
 // JS Token 序列化、字面量解码、文本压缩与嵌入 CSS/静态表压缩工具
 'use strict';
 

@@ -345,14 +345,19 @@ export function resolveActiveRpcScope(tel) {
 }
 
 export async function invokeRendererLsRpc(tel, method, body = {}, opts = null) {
+  const asyncCtx = RPC_ROUTE_STORAGE.getStore();
+  const routeOpts = opts || (asyncCtx && asyncCtx.owner === tel ? asyncCtx : null);
+  const quotaScopeKey =
+    (routeOpts?.preferredEntry?.targetId && `target:${routeOpts.preferredEntry.targetId}`) ||
+    normalizeUsageScopeKey(routeOpts?.scopeKey || '') ||
+    (routeOpts?.preferredEntry ? resolveEntryScopeKey(routeOpts.preferredEntry) : '') ||
+    'default';
   let effectiveBody = body;
   if (method === 'RetrieveUserQuotaSummary' && tel._quotaForceRefreshGuard) {
-    const decision = tel._quotaForceRefreshGuard.prepare(body);
+    const decision = tel._quotaForceRefreshGuard.prepare(body, quotaScopeKey);
     if (decision.action === 'cached') return decision.result;
     effectiveBody = decision.body;
   }
-  const asyncCtx = RPC_ROUTE_STORAGE.getStore();
-  const routeOpts = opts || (asyncCtx && asyncCtx.owner === tel ? asyncCtx : null);
   const telLang = resolveServiceLocale(
     { lang: opts?.lang || opts?.locale || '', getConfig: () => tel?._getCdp?.()?.readConfig?.() },
     'en'
@@ -386,7 +391,9 @@ export async function invokeRendererLsRpc(tel, method, body = {}, opts = null) {
       }
       if (method === 'RetrieveUserQuotaSummary') {
         const normalized = normalizeRendererQuotaSummary(raw);
-        tel._quotaForceRefreshGuard?.recordSuccess(normalized);
+        const entryQuotaScope =
+          (entry?.targetId && `target:${entry.targetId}`) || quotaScopeKey;
+        tel._quotaForceRefreshGuard?.recordSuccess(normalized, entryQuotaScope);
         return normalized;
       }
       if (method === 'GetAllCascadeTrajectories') {

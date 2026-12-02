@@ -1,3 +1,9 @@
+// >>> rust-anything: security-rs is on. `rust-anything disable ../../rust/security-rs` removes this block.
+// @ts-ignore
+const __rustAnything_security_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_SECURITY !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(import.meta.dirname, "../../rust/security-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_security_rs) { parseIpv4Octets = __rustAnything_security_rs.parseIpv4Octets; isBlockedCloudOrUnspecifiedIpv4 = __rustAnything_security_rs.isBlockedCloudOrUnspecifiedIpv4; isPrivateOrLoopbackIpv4 = __rustAnything_security_rs.isPrivateOrLoopbackIpv4; parseIpv6Hextets = __rustAnything_security_rs.parseIpv6Hextets; isExplicitLoopbackHost = __rustAnything_security_rs.isExplicitLoopbackHost; isBlockedSsrfHost = __rustAnything_security_rs.isBlockedSsrfHost; isPrivateOrReservedIp = __rustAnything_security_rs.isPrivateOrReservedIp }
+// <<< rust-anything: security-rs
 // 出网 SSRF / DNS Rebinding 防护与防符号链接独占原子落盘工具（L3 安全底座）
 import crypto from 'node:crypto';
 import dns from 'node:dns';

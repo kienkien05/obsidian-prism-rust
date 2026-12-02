@@ -1,3 +1,9 @@
+// >>> rust-anything: compiler-rs is on. `rust-anything disable ../../rust/compiler-rs` removes this block.
+// @ts-ignore
+const __rustAnything_compiler_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_COMPILER !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/compiler-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_compiler_rs) { resolveBundleCachePathOption = __rustAnything_compiler_rs.resolveBundleCachePathOption; isShardedCachePath = __rustAnything_compiler_rs.isShardedCachePath; resolveChannelCacheFormat = __rustAnything_compiler_rs.resolveChannelCacheFormat; resolveChannelShardFilename = __rustAnything_compiler_rs.resolveChannelShardFilename; resolveChannelStatsKey = __rustAnything_compiler_rs.resolveChannelStatsKey; computeSourceStatsBinding = __rustAnything_compiler_rs.computeSourceStatsBinding; isValidSourceStatsArray = __rustAnything_compiler_rs.isValidSourceStatsArray; isValidBundleBaseTemplate = __rustAnything_compiler_rs.isValidBundleBaseTemplate; isValidBundleCacheEntry = __rustAnything_compiler_rs.isValidBundleCacheEntry; isValidChannelCacheEntry = __rustAnything_compiler_rs.isValidChannelCacheEntry; extractValidChannelsMap = __rustAnything_compiler_rs.extractValidChannelsMap }
+// <<< rust-anything: compiler-rs
 // .bundle-cache.json v2 格式常量、完整性校验器与只读冻结辅助（纯无状态逻辑）
 'use strict';
 

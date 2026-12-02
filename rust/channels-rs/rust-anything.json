@@ -1,0 +1,109 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/channels/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "channels-rs",
+  "exports": [
+    {
+      "name": "isSafeV2SidebarClientSource",
+      "file": "src/channels/builders-core.cjs",
+      "line": 44,
+      "params": [
+        {
+          "name": "src",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolvePeriodicPickerMode",
+      "file": "src/channels/registry.cjs",
+      "line": 35,
+      "params": [
+        {
+          "name": "cfg",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "buildPageHealthProbeExpression",
+      "file": "src/channels/registry.cjs",
+      "line": 463,
+      "params": [
+        {
+          "name": "specs",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "getChannelTeardownExpression",
+      "file": "src/channels/teardown.cjs",
+      "line": 552,
+      "reason": "returns static JS browser teardown strings until Wave 4"
+    },
+    {
+      "name": "createAddonChannelBuilders",
+      "file": "src/channels/builders-addons.cjs",
+      "line": 19,
+      "reason": "kept on request"
+    },
+    {
+      "name": "createCoreChannelBuilders",
+      "file": "src/channels/builders-core.cjs",
+      "line": 52,
+      "reason": "kept on request"
+    },
+    {
+      "name": "createI18nChannelBuilders",
+      "file": "src/channels/builders-i18n.cjs",
+      "line": 20,
+      "reason": "kept on request"
+    },
+    {
+      "name": "createRuntimeChannelBuilders",
+      "file": "src/channels/builders-runtime.cjs",
+      "line": 36,
+      "reason": "kept on request"
+    },
+    {
+      "name": "createStudioChannelBuilders",
+      "file": "src/channels/builders-studio.cjs",
+      "line": 52,
+      "reason": "kept on request"
+    },
+    {
+      "name": "createChannelRegistry",
+      "file": "src/channels/registry.cjs",
+      "line": 512,
+      "reason": "kept on request"
+    }
+  ]
+}

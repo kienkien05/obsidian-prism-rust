@@ -1,3 +1,9 @@
+// >>> rust-anything: config-rs is on. `rust-anything disable ../../rust/config-rs` removes this block.
+// @ts-ignore
+const __rustAnything_config_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_CONFIG !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/config-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_config_rs) { normalizeMascotConfigValue = __rustAnything_config_rs.normalizeMascotConfigValue; validateConfigEntry = __rustAnything_config_rs.validateConfigEntry; isPerformanceModeExplicit = __rustAnything_config_rs.isPerformanceModeExplicit; wasPerformanceModeAuto = __rustAnything_config_rs.wasPerformanceModeAuto; reconcileConfigAliases = __rustAnything_config_rs.reconcileConfigAliases }
+// <<< rust-anything: config-rs
 // 声明式配置单一真相源（L0 契约层，零副作用、零外部依赖）
 // 自动派生 DEFAULT_CONFIG、VALIDATORS、validateConfigEntry 与 reconcileConfigAliases。
 'use strict';

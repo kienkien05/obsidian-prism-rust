@@ -1,0 +1,361 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/utils/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "utils-rs",
+  "exports": [
+    {
+      "name": "sha256Text",
+      "file": "src/utils/fs-safe.cjs",
+      "line": 183,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "computeHash",
+      "file": "src/utils/fs-safe.cjs",
+      "line": 187,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "serializeJsonForEval",
+      "file": "src/utils/fs-safe.cjs",
+      "line": 197,
+      "params": [
+        {
+          "name": "val",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "formatInstallSelfCheckSummaryLocalized",
+      "file": "src/utils/install-summary-i18n.cjs",
+      "line": 270,
+      "params": [
+        {
+          "name": "res",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "opts",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalizeServiceLocale",
+      "file": "src/utils/service-locale.cjs",
+      "line": 18,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "fallback",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "detectSystemServiceLocale",
+      "file": "src/utils/service-locale.cjs",
+      "line": 38,
+      "params": [
+        {
+          "name": "opts",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "formatTemplate",
+      "file": "src/utils/service-locale.cjs",
+      "line": 134,
+      "params": [
+        {
+          "name": "template",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "params",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "sanitizeBatchEchoText",
+      "file": "src/utils/service-messages-storage.cjs",
+      "line": 228,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isPathInsideRoot",
+      "file": "src/utils/sync-manifest.cjs",
+      "line": 18,
+      "params": [
+        {
+          "name": "rootDir",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "candidatePath",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "allowEqual",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isSafeManagedRelPath",
+      "file": "src/utils/sync-manifest.cjs",
+      "line": 24,
+      "params": [
+        {
+          "name": "relPath",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "arg1",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "shouldExcludeSyncRelPath",
+      "file": "src/utils/sync-manifest.cjs",
+      "line": 40,
+      "params": [
+        {
+          "name": "relPath",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "hasHiddenPathSegment",
+      "file": "src/utils/sync-manifest.cjs",
+      "line": 56,
+      "params": [
+        {
+          "name": "relPath",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalizeSyncSubdirs",
+      "file": "src/utils/sync-manifest.cjs",
+      "line": 67,
+      "params": [
+        {
+          "name": "rawSubdirs",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "opts",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "readPkgVersionSafe",
+      "file": "src/utils/fs-safe.cjs",
+      "line": 22,
+      "reason": "kept on request"
+    },
+    {
+      "name": "isSymlinkPathSync",
+      "file": "src/utils/fs-safe.cjs",
+      "line": 31,
+      "reason": "kept on request"
+    },
+    {
+      "name": "assertSafeRegularFileSync",
+      "file": "src/utils/fs-safe.cjs",
+      "line": 45,
+      "reason": "kept on request"
+    },
+    {
+      "name": "writeFileAtomicNoSymlinkSync",
+      "file": "src/utils/fs-safe.cjs",
+      "line": 75,
+      "reason": "kept on request"
+    },
+    {
+      "name": "writeFileAtomicallyNoSymlinkSync",
+      "file": "src/utils/fs-safe.cjs",
+      "line": 75,
+      "reason": "kept on request"
+    },
+    {
+      "name": "getFileSig",
+      "file": "src/utils/fs-safe.cjs",
+      "line": 178,
+      "reason": "kept on request"
+    },
+    {
+      "name": "createMessageResolver",
+      "file": "src/utils/service-locale.cjs",
+      "line": 158,
+      "reason": "kept on request"
+    },
+    {
+      "name": "collectManagedSubdirFiles",
+      "file": "src/utils/sync-manifest.cjs",
+      "line": 98,
+      "reason": "kept on request"
+    },
+    {
+      "name": "normalizeFsComparePath",
+      "file": "src/utils/fs-safe.cjs",
+      "line": 40,
+      "reason": "cwd-dependent relative resolution differs across record/diff tempdirs"
+    },
+    {
+      "name": "normalizeComparePath",
+      "file": "src/utils/sync-manifest.cjs",
+      "line": 13,
+      "reason": "cwd-dependent relative resolution differs across record/diff tempdirs"
+    },
+    {
+      "name": "resolveServiceLocale",
+      "file": "src/utils/service-locale.cjs",
+      "line": 74,
+      "reason": "accepts getConfig/getLanguage JS callback properties"
+    },
+    {
+      "name": "pickServiceMessage",
+      "file": "src/utils/service-locale.cjs",
+      "line": 145,
+      "reason": "accepts getConfig/getLanguage JS callback properties"
+    }
+  ]
+}

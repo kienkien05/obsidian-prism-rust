@@ -1,3 +1,9 @@
+// >>> rust-anything: platform-rs is on. `rust-anything disable ../../rust/platform-rs` removes this block.
+// @ts-ignore
+const __rustAnything_platform_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_PLATFORM !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/platform-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_platform_rs) { hasRemoteDebuggingPortSwitch = __rustAnything_platform_rs.hasRemoteDebuggingPortSwitch; appendCdpFlagToArguments = __rustAnything_platform_rs.appendCdpFlagToArguments; stripCdpFlagFromArguments = __rustAnything_platform_rs.stripCdpFlagFromArguments; isAntigravityShortcutTarget = __rustAnything_platform_rs.isAntigravityShortcutTarget; isAntigravityLinuxTarget = __rustAnything_platform_rs.isAntigravityLinuxTarget; isMainAntigravityProcessSignature = __rustAnything_platform_rs.isMainAntigravityProcessSignature }
+// <<< rust-anything: platform-rs
 // 跨平台 CDP 启动参数词法操作、主进程目标签名判别与快捷方式修补记录（供 win-lnk / linux-desktop / host-relaunch 共用）
 'use strict';
 

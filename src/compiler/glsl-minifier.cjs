@@ -1,3 +1,9 @@
+// >>> rust-anything: compiler-rs is on. `rust-anything disable ../../rust/compiler-rs` removes this block.
+// @ts-ignore
+const __rustAnything_compiler_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_COMPILER !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/compiler-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_compiler_rs) { minifyGlsl = __rustAnything_compiler_rs.minifyGlsl }
+// <<< rust-anything: compiler-rs
 // 零依赖 GLSL ES 3.00 安全压缩与局部变量重命名器（L0 纯变换，保护 uniform/in/out/struct 与内置符号）
 'use strict';
 

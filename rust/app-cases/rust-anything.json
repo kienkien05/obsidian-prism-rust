@@ -1,0 +1,16 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "probe-host-compat",
+  "run": [
+    "node",
+    "scripts/probe-host-compat.mjs"
+  ],
+  "timeout_secs": 30,
+  "recorded": [
+    "usage-no-args",
+    "snapshot-replica-text",
+    "snapshot-replica-json",
+    "snapshot-replica-strict-shell",
+    "snapshot-missing-file"
+  ]
+}

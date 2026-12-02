@@ -1,0 +1,637 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/compiler/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "compiler-rs",
+  "exports": [
+    {
+      "name": "resolveBundleCachePathOption",
+      "file": "src/compiler/cache-validate.cjs",
+      "line": 83,
+      "params": [
+        {
+          "name": "opts",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isShardedCachePath",
+      "file": "src/compiler/cache-validate.cjs",
+      "line": 34,
+      "params": [
+        {
+          "name": "cachePath",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "opts",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolveChannelCacheFormat",
+      "file": "src/compiler/cache-validate.cjs",
+      "line": 42,
+      "params": [
+        {
+          "name": "channelName",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolveChannelShardFilename",
+      "file": "src/compiler/cache-validate.cjs",
+      "line": 52,
+      "params": [
+        {
+          "name": "channelName",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolveChannelStatsKey",
+      "file": "src/compiler/cache-validate.cjs",
+      "line": 60,
+      "params": [
+        {
+          "name": "channelName",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "computeSourceStatsBinding",
+      "file": "src/compiler/cache-validate.cjs",
+      "line": 67,
+      "params": [
+        {
+          "name": "pluginVersion",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "scopeKey",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "sourceHash",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "sourceStats",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isValidSourceStatsArray",
+      "file": "src/compiler/cache-validate.cjs",
+      "line": 73,
+      "params": [
+        {
+          "name": "stats",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isValidBundleBaseTemplate",
+      "file": "src/compiler/cache-validate.cjs",
+      "line": 121,
+      "params": [
+        {
+          "name": "parsed",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "arg1",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isValidBundleCacheEntry",
+      "file": "src/compiler/cache-validate.cjs",
+      "line": 143,
+      "params": [
+        {
+          "name": "entry",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "baseTemplate",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isValidChannelCacheEntry",
+      "file": "src/compiler/cache-validate.cjs",
+      "line": 174,
+      "params": [
+        {
+          "name": "channelName",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "entry",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extractValidChannelsMap",
+      "file": "src/compiler/cache-validate.cjs",
+      "line": 219,
+      "params": [
+        {
+          "name": "rawChannels",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalizeLangIdNode",
+      "file": "src/compiler/ch1-templates.cjs",
+      "line": 32,
+      "params": [
+        {
+          "name": "rawLang",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "fallback",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "minifyGlsl",
+      "file": "src/compiler/glsl-minifier.cjs",
+      "line": 29,
+      "params": [
+        {
+          "name": "glsl",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "hasLoneUtf16Surrogate",
+      "file": "src/compiler/js-serializer.cjs",
+      "line": 147,
+      "params": [
+        {
+          "name": "strVal",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isIdChar",
+      "file": "src/compiler/js-tokenizer.cjs",
+      "line": 60,
+      "params": [
+        {
+          "name": "ch",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "needsSpace",
+      "file": "src/compiler/js-tokenizer.cjs",
+      "line": 73,
+      "params": [
+        {
+          "name": "a",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "b",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "listSelfFingerprintFiles",
+      "file": "src/compiler/bundle-cache-io.cjs",
+      "line": 35,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "createBundleCacheIo",
+      "file": "src/compiler/bundle-cache-io.cjs",
+      "line": 92,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "createInitialBundleCacheStats",
+      "file": "src/compiler/bundle-cache.cjs",
+      "line": 24,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "createBundleCache",
+      "file": "src/compiler/bundle-cache.cjs",
+      "line": 51,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "freezeBundleCacheRoot",
+      "file": "src/compiler/cache-validate.cjs",
+      "line": 100,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "createCh1Compiler",
+      "file": "src/compiler/ch1-bundle.cjs",
+      "line": 36,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "extractSingleLangRuntimeSlice",
+      "file": "src/compiler/ch1-templates.cjs",
+      "line": 48,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "createCh1Templates",
+      "file": "src/compiler/ch1-templates.cjs",
+      "line": 65,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "flattenNestedCss",
+      "file": "src/compiler/css-flatten.cjs",
+      "line": 339,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "expandTopLevelIsCss",
+      "file": "src/compiler/css-flatten.cjs",
+      "line": 626,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "classifySelectorSubject",
+      "file": "src/compiler/css-flatten.cjs",
+      "line": 291,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "computeSelectorSpecificity",
+      "file": "src/compiler/css-flatten.cjs",
+      "line": 137,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "isSafeExpandableSelector",
+      "file": "src/compiler/css-flatten.cjs",
+      "line": 189,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "stripCssCommentsSafe",
+      "file": "src/compiler/css-flatten.cjs",
+      "line": 73,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "minifyCss",
+      "file": "src/compiler/css-pack.cjs",
+      "line": 6,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "serializeJsValue",
+      "file": "src/compiler/css-pack.cjs",
+      "line": 131,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "serializeStringListExpr",
+      "file": "src/compiler/css-pack.cjs",
+      "line": 137,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "splitTopLevelCssRules",
+      "file": "src/compiler/css-pack.cjs",
+      "line": 584,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "classifyCssRule",
+      "file": "src/compiler/css-pack.cjs",
+      "line": 649,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "splitCssIntoBuckets",
+      "file": "src/compiler/css-pack.cjs",
+      "line": 664,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "assembleBucketedCss",
+      "file": "src/compiler/css-pack.cjs",
+      "line": 670,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "packLzssJsExpr",
+      "file": "src/compiler/css-pack.cjs",
+      "line": 160,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "collectWindowFrequencies",
+      "file": "src/compiler/css-pack.cjs",
+      "line": 349,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "applyBatchPhraseReplacements",
+      "file": "src/compiler/css-pack.cjs",
+      "line": 392,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "packCssJsExpr",
+      "file": "src/compiler/css-pack.cjs",
+      "line": 674,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "compactMangledTokens",
+      "file": "src/compiler/js-mangler-passes.cjs",
+      "line": 17,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "serializeTokens",
+      "file": "src/compiler/js-serializer.cjs",
+      "line": 27,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "decodeSimpleJsString",
+      "file": "src/compiler/js-serializer.cjs",
+      "line": 93,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "decodeSimpleTemplateBody",
+      "file": "src/compiler/js-serializer.cjs",
+      "line": 163,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "packTextJsExpr",
+      "file": "src/compiler/js-serializer.cjs",
+      "line": 213,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "compactStaticStringArrayMap",
+      "file": "src/compiler/js-serializer.cjs",
+      "line": 331,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "minifyEmbeddedCssTemplate",
+      "file": "src/compiler/js-serializer.cjs",
+      "line": 444,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "scanModulePoolCandidates",
+      "file": "src/compiler/js-string-pool.cjs",
+      "line": 22,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "applyModulePoolReplacements",
+      "file": "src/compiler/js-string-pool.cjs",
+      "line": 280,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "internAndPackModuleStrings",
+      "file": "src/compiler/js-string-pool.cjs",
+      "line": 445,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "minifyJs",
+      "file": "src/compiler/js-string-pool.cjs",
+      "line": 473,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "minifySingleSource",
+      "file": "src/compiler/js-string-pool.cjs",
+      "line": 477,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "tokenizeJs",
+      "file": "src/compiler/js-tokenizer.cjs",
+      "line": 82,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "createShortNameGen",
+      "file": "src/compiler/js-tokenizer.cjs",
+      "line": 373,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "buildSyncRootFiles",
+      "file": "src/compiler/part-preprocess.cjs",
+      "line": 83,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "minifyEmbeddedGlslTemplates",
+      "file": "src/compiler/part-preprocess.cjs",
+      "line": 105,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "stripJsFunctionsByName",
+      "file": "src/compiler/part-preprocess.cjs",
+      "line": 115,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "stripUnusedUpstreamMenuObserver",
+      "file": "src/compiler/part-preprocess.cjs",
+      "line": 178,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "preprocessPartToUnits",
+      "file": "src/compiler/part-preprocess.cjs",
+      "line": 213,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "desugarInterpolatedTemplateTokens",
+      "file": "src/compiler/part-preprocess.cjs",
+      "line": 244,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "foldStaticCssConstTokens",
+      "file": "src/compiler/part-preprocess.cjs",
+      "line": 345,
+      "reason": "deferred to incremental compiler wave"
+    },
+    {
+      "name": "mangleSafeLocals",
+      "file": "src/compiler/js-mangler.cjs",
+      "line": 12,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    }
+  ]
+}

@@ -1,0 +1,923 @@
+{"fn":"sha256Text","args":[["a",1]],"error":"The \"data\" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Array"}
+{"fn":"sha256Text","args":[true],"error":"The \"data\" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received type boolean (true)"}
+{"fn":"sha256Text","args":["x"],"ok":"2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881"}
+{"fn":"sha256Text","args":[0],"error":"The \"data\" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received type number (0)"}
+{"fn":"sha256Text","args":[null],"error":"The \"data\" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received null"}
+{"fn":"sha256Text","args":[{"a":"b"}],"error":"The \"data\" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Object"}
+{"fn":"sha256Text","args":[{}],"error":"The \"data\" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Object"}
+{"fn":"sha256Text","args":[{"a":{"b":"c"}}],"error":"The \"data\" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Object"}
+{"fn":"sha256Text","args":[[]],"error":"The \"data\" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Array"}
+{"fn":"sha256Text","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"error":"The \"data\" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Object"}
+{"fn":"sha256Text","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"error":"The \"data\" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Object"}
+{"fn":"sha256Text","args":[[3,1,2]],"error":"The \"data\" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Array"}
+{"fn":"computeHash","args":[[]],"ok":"ztntfp"}
+{"fn":"computeHash","args":[{"a":{"b":"c"}}],"ok":"ztntfp"}
+{"fn":"computeHash","args":[true],"ok":"ztntfp"}
+{"fn":"computeHash","args":[{"a":"b"}],"ok":"ztntfp"}
+{"fn":"computeHash","args":[0],"ok":"ztntfp"}
+{"fn":"computeHash","args":["x"],"ok":"1y7mkjr"}
+{"fn":"computeHash","args":[["a",1]],"error":"str.charCodeAt is not a function"}
+{"fn":"computeHash","args":[{}],"ok":"ztntfp"}
+{"fn":"computeHash","args":[null],"error":"Cannot read properties of null (reading 'length')"}
+{"fn":"computeHash","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"ok":"ztntfp"}
+{"fn":"computeHash","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"ok":"ztntfp"}
+{"fn":"computeHash","args":[[3,1,2]],"error":"str.charCodeAt is not a function"}
+{"fn":"serializeJsonForEval","args":[[]],"ok":"[]"}
+{"fn":"serializeJsonForEval","args":[{"a":"b"}],"ok":"{\"a\":\"b\"}"}
+{"fn":"serializeJsonForEval","args":[["a",1]],"ok":"[\"a\",1]"}
+{"fn":"serializeJsonForEval","args":[{}],"ok":"{}"}
+{"fn":"serializeJsonForEval","args":[null],"ok":"null"}
+{"fn":"serializeJsonForEval","args":["x"],"ok":"\"x\""}
+{"fn":"serializeJsonForEval","args":[0],"ok":"0"}
+{"fn":"serializeJsonForEval","args":[{"a":{"b":"c"}}],"ok":"{\"a\":{\"b\":\"c\"}}"}
+{"fn":"serializeJsonForEval","args":[true],"ok":"true"}
+{"fn":"serializeJsonForEval","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"ok":"{\"2\":4,\"10\":3,\"zebra\":1,\"apple\":2,\"é\":5,\"Apple\":6}"}
+{"fn":"serializeJsonForEval","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"ok":"{\"n\":9007199254740992,\"f\":1e+21,\"t\":0.1,\"neg\":-7}"}
+{"fn":"serializeJsonForEval","args":[[3,1,2]],"ok":"[3,1,2]"}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":["x",true],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[0,{"$undefined":true}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[0],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":"b"}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[null,["a",1]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[[],"x"],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":{"b":"c"}},true],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":["x","x"],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[[]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[["a",1],{"a":"b"}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":["x",{"$undefined":true}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":{"b":"c"}},{"$undefined":true}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":{"b":"c"}},"x"],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[0,{}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[0,null],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[true,{"a":"b"}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":"b"},{"a":"b"}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{},true],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[true,["a",1]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{},"x"],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[[],{"a":{"b":"c"}}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":["x",{"a":{"b":"c"}}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[[],true],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[null,0],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":{"b":"c"}},{"a":{"b":"c"}}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[["a",1],[]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[0,true],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":{"b":"c"}},0],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[["a",1],null],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[true,"x"],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":{"b":"c"}},[]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[["a",1],{"$undefined":true}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[["a",1],0],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[null,{"a":{"b":"c"}}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[[],0],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":["x",0],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":{"b":"c"}},{}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[["a",1],"x"],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":["x",{"a":"b"}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[null],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{},[]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":"b"},{"$undefined":true}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[[],null],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[0,[]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{},{"a":{"b":"c"}}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":"b"},0],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[["a",1],{}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[0,"x"],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[true,{"a":{"b":"c"}}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[[],{}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":"b"},[]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{},{}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[true,{}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":"b"},{"a":{"b":"c"}}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[["a",1],true],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[["a",1]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{},null],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[null,{"$undefined":true}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[[],["a",1]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":["x",[]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[null,{}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":["x"],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[true,null],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[[],[]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":"b"},true],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":["X","x"],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[true,true],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[true,[]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[true],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[true,0],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[null,[]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[0,["a",1]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[true,{"$undefined":true}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[null,null],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[0,{"a":"b"}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":{"b":"c"}},{"a":"b"}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[[],{"$undefined":true}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[null,"x"],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[null,true],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":"b"},["a",1]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{},{"a":"b"}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[null,{"a":"b"}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[0,{"a":{"b":"c"}}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":"b"},null],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":{"b":"c"}},null],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":["x",["a",1]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":"b"},"x"],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[["a",1],{"a":{"b":"c"}}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{},["a",1]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":"b"},{}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[[],{"a":"b"}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{},{"$undefined":true}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":{"b":"c"}},["a",1]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"a":{"b":"c"}}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":["x",null],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{},0],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[["a",1],["a",1]],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[0,0],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":["x",{}],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":["x","X"],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},true],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},true],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"formatInstallSelfCheckSummaryLocalized","args":[[3,1,2],true],"ok":"\n================ Obsidian Prism 安装自检摘要 / Self-Check Summary ================\n[中文] 插件目录: \n[中文] 后台守护: 未启动 | 已连接窗口: 0 | 思考翻译模块: 缺失 | 壁纸通道(Ch7): 缺失 | 独立Watcher: 未安装(原生Sidecar/源码模式)\n[中文] 快捷方式 --remote-debugging-port=0: 本次新补齐 0 个，已就绪 0 个。\n[中文] 提示: 思考过程翻译默认处于关闭态 (off, 0 B 注入)，请打开 Antigravity「设置 -> 外观 -> Obsidian Prism」手动开启「机器翻译」或「AI 流式转译」。\n[中文] 当前未检测到裸启冲突；随时可运行 `node tools/install-plugin.cjs --status` 复核插件状态。\n[EN] Plugin Dir: \n[EN] Daemon: stopped | Attached Windows: 0 | ThoughtTranslator: missing | Wallpaper(Ch7): missing | Watcher: not-installed\n[EN] Shortcuts --remote-debugging-port=0: patched 0, already ready 0.\n[EN] Note: Thought Translator is OFF by default (0 B injected). Enable Machine or AI streaming mode in Settings -> Appearance -> Obsidian Prism.\n[EN] Status healthy. Run `node tools/install-plugin.cjs --status` anytime to verify.\n=================================================================================="}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"a.b.chello"],"ok":"a.b.chello"}
+{"fn":"normalizeServiceLocale","args":["x",""],"ok":""}
+{"fn":"normalizeServiceLocale","args":[["a",1],"İstanbul"],"ok":"İstanbul"}
+{"fn":"normalizeServiceLocale","args":[true,"straße"],"ok":"straße"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"}],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[["a",1],":"],"ok":":"}
+{"fn":"normalizeServiceLocale","args":[{},"日本語のテキスト"],"ok":"日本語のテキスト"}
+{"fn":"normalizeServiceLocale","args":[["a",1]],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"ünïcödé"],"ok":"ünïcödé"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"a..ba..b"],"ok":"a..ba..b"}
+{"fn":"normalizeServiceLocale","args":[[],"日本語のテキストa😀b😀c"],"ok":"日本語のテキストa😀b😀c"}
+{"fn":"normalizeServiceLocale","args":["x","x"],"ok":"x"}
+{"fn":"normalizeServiceLocale","args":["x","ΣΊΣΥΦΟΣ./x/**/*.json"],"ok":"ΣΊΣΥΦΟΣ./x/**/*.json"}
+{"fn":"normalizeServiceLocale","args":[0,"line1\nline2"],"ok":"line1\nline2"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"src/a/b.ts"],"ok":"src/a/b.ts"}
+{"fn":"normalizeServiceLocale","args":["x","ab"],"ok":"ab"}
+{"fn":"normalizeServiceLocale","args":["x","hello world"],"ok":"hello world"}
+{"fn":"normalizeServiceLocale","args":["x","ab:"],"ok":"ab:"}
+{"fn":"normalizeServiceLocale","args":[true,{"$undefined":true}],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},{"$undefined":true}],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":["x",":"],"ok":":"}
+{"fn":"normalizeServiceLocale","args":[true,".leading"],"ok":".leading"}
+{"fn":"normalizeServiceLocale","args":[[],"İstanbul"],"ok":"İstanbul"}
+{"fn":"normalizeServiceLocale","args":[0,{"$undefined":true}],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[true,"a:b:c"],"ok":"a:b:c"}
+{"fn":"normalizeServiceLocale","args":[0,":"],"ok":":"}
+{"fn":"normalizeServiceLocale","args":["d","Hello World"],"ok":"Hello World"}
+{"fn":"normalizeServiceLocale","args":[{},"ns:key.path"],"ok":"ns:key.path"}
+{"fn":"normalizeServiceLocale","args":["x","ünïcödé"],"ok":"ünïcödé"}
+{"fn":"normalizeServiceLocale","args":[0,"key_name-1"],"ok":"key_name-1"}
+{"fn":"normalizeServiceLocale","args":[[],"ΣΊΣΥΦΟΣ"],"ok":"ΣΊΣΥΦΟΣ"}
+{"fn":"normalizeServiceLocale","args":["x","tab\tseparated"],"ok":"tab\tseparated"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"a😀b😀c"],"ok":"a😀b😀c"}
+{"fn":"normalizeServiceLocale","args":[null],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[{}],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[[],"line1\nline2"],"ok":"line1\nline2"}
+{"fn":"normalizeServiceLocale","args":[true,"src/a/b.tsİstanbul"],"ok":"src/a/b.tsİstanbul"}
+{"fn":"normalizeServiceLocale","args":["x"],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[null,"İstanbul"],"ok":"İstanbul"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"Hello Worldsrc/a/b.ts"],"ok":"Hello Worldsrc/a/b.ts"}
+{"fn":"normalizeServiceLocale","args":[null,"ns:key.path"],"ok":"ns:key.path"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"ΣΊΣΥΦΟΣ"],"ok":"ΣΊΣΥΦΟΣ"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"é"],"ok":"é"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"straßetrailing."],"ok":"straßetrailing."}
+{"fn":"normalizeServiceLocale","args":[["a",1],""],"ok":""}
+{"fn":"normalizeServiceLocale","args":["x","straße"],"ok":"straße"}
+{"fn":"normalizeServiceLocale","args":[true],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":["x","key_name-1a:b:c"],"ok":"key_name-1a:b:c"}
+{"fn":"normalizeServiceLocale","args":[true,"key_name-1"],"ok":"key_name-1"}
+{"fn":"normalizeServiceLocale","args":[{},{"$undefined":true}],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[[],"hello world"],"ok":"hello world"}
+{"fn":"normalizeServiceLocale","args":[0,"HELLO"],"ok":"HELLO"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"  padded  日本語のテキスト"],"ok":"  padded  日本語のテキスト"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"{name} has {count} items"],"ok":"{name} has {count} items"}
+{"fn":"normalizeServiceLocale","args":["x","trailing.日本語のテキスト"],"ok":"trailing.日本語のテキスト"}
+{"fn":"normalizeServiceLocale","args":[{},"﻿bom"],"ok":"﻿bom"}
+{"fn":"normalizeServiceLocale","args":[{},"İstanbul"],"ok":"İstanbul"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}}],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"abc"],"ok":"abc"}
+{"fn":"normalizeServiceLocale","args":[0,"trailing."],"ok":"trailing."}
+{"fn":"normalizeServiceLocale","args":["x",{"$undefined":true}],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[null,"a:b:c"],"ok":"a:b:c"}
+{"fn":"normalizeServiceLocale","args":[[],"straße"],"ok":"straße"}
+{"fn":"normalizeServiceLocale","args":[0,"src/a/b.tsab"],"ok":"src/a/b.tsab"}
+{"fn":"normalizeServiceLocale","args":[{},"line1\nline2"],"ok":"line1\nline2"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"a.b.c"],"ok":"a.b.c"}
+{"fn":"normalizeServiceLocale","args":[true,"a"],"ok":"a"}
+{"fn":"normalizeServiceLocale","args":[true,":"],"ok":":"}
+{"fn":"normalizeServiceLocale","args":[{},":"],"ok":":"}
+{"fn":"normalizeServiceLocale","args":[{},"a:b:c:"],"ok":"a:b:c:"}
+{"fn":"normalizeServiceLocale","args":[[],{"$undefined":true}],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"﻿bom"],"ok":"﻿bom"}
+{"fn":"normalizeServiceLocale","args":[true,":HELLO"],"ok":":HELLO"}
+{"fn":"normalizeServiceLocale","args":[0,"a:b:c"],"ok":"a:b:c"}
+{"fn":"normalizeServiceLocale","args":[null,"line1\nline2"],"ok":"line1\nline2"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"trailing."],"ok":"trailing."}
+{"fn":"normalizeServiceLocale","args":[[],"ns:key.path"],"ok":"ns:key.path"}
+{"fn":"normalizeServiceLocale","args":[true,"trailing.emoji 👍🏽 mix"],"ok":"trailing.emoji 👍🏽 mix"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"key_name-1a😀b😀c"],"ok":"key_name-1a😀b😀c"}
+{"fn":"normalizeServiceLocale","args":["x","a😀b😀c"],"ok":"a😀b😀c"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"line1\nline2"],"ok":"line1\nline2"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"HELLO"],"ok":"HELLO"}
+{"fn":"normalizeServiceLocale","args":[{},"trailing."],"ok":"trailing."}
+{"fn":"normalizeServiceLocale","args":[[],"é:"],"ok":"é:"}
+{"fn":"normalizeServiceLocale","args":[null,"hello world"],"ok":"hello world"}
+{"fn":"normalizeServiceLocale","args":[[],"hello"],"ok":"hello"}
+{"fn":"normalizeServiceLocale","args":[0,"日本語のテキストhello world"],"ok":"日本語のテキストhello world"}
+{"fn":"normalizeServiceLocale","args":[{},"a.b.c"],"ok":"a.b.c"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"HELLO"],"ok":"HELLO"}
+{"fn":"normalizeServiceLocale","args":[null,{"$undefined":true}],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"ab"],"ok":"ab"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"{name} has {count} items"],"ok":"{name} has {count} items"}
+{"fn":"normalizeServiceLocale","args":[0,"a"],"ok":"a"}
+{"fn":"normalizeServiceLocale","args":[{},"helloemoji 👍🏽 mix"],"ok":"helloemoji 👍🏽 mix"}
+{"fn":"normalizeServiceLocale","args":[true,"a..b"],"ok":"a..b"}
+{"fn":"normalizeServiceLocale","args":["x","é"],"ok":"é"}
+{"fn":"normalizeServiceLocale","args":[[]],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"a:b:c"],"ok":"a:b:c"}
+{"fn":"normalizeServiceLocale","args":["dkey","Hello Worldkey_name-1"],"ok":"Hello Worldkey_name-1"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"日本語のテキストstraße"],"ok":"日本語のテキストstraße"}
+{"fn":"normalizeServiceLocale","args":[null,"straßea:b:c"],"ok":"straßea:b:c"}
+{"fn":"normalizeServiceLocale","args":[0,"src/a/b.ts"],"ok":"src/a/b.ts"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"hello"],"ok":"hello"}
+{"fn":"normalizeServiceLocale","args":["x","  padded  "],"ok":"  padded  "}
+{"fn":"normalizeServiceLocale","args":["D","ünïcödé"],"ok":"ünïcödé"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"ΣΊΣΥΦΟΣ日本語のテキスト"],"ok":"ΣΊΣΥΦΟΣ日本語のテキスト"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"﻿bom"],"ok":"﻿bom"}
+{"fn":"normalizeServiceLocale","args":[true,"日本語のテキスト"],"ok":"日本語のテキスト"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},{"$undefined":true}],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[0,"a.b.c"],"ok":"a.b.c"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"a"],"ok":"a"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"trailing.ns:key.path"],"ok":"trailing.ns:key.path"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"tab\tseparatedstraße"],"ok":"tab\tseparatedstraße"}
+{"fn":"normalizeServiceLocale","args":[[],":a"],"ok":":a"}
+{"fn":"normalizeServiceLocale","args":[true,"日本語のテキストa"],"ok":"日本語のテキストa"}
+{"fn":"normalizeServiceLocale","args":[null,"a😀b😀c"],"ok":"a😀b😀c"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"hello"],"ok":"hello"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"HELLO  padded  "],"ok":"HELLO  padded  "}
+{"fn":"normalizeServiceLocale","args":[["a",1],"abcab"],"ok":"abcab"}
+{"fn":"normalizeServiceLocale","args":[{},"straße"],"ok":"straße"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"./x/**/*.json"],"ok":"./x/**/*.json"}
+{"fn":"normalizeServiceLocale","args":[{},"😀"],"ok":"😀"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"Hello World"],"ok":"Hello World"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"./x/**/*.json"],"ok":"./x/**/*.json"}
+{"fn":"normalizeServiceLocale","args":[[],"a"],"ok":"a"}
+{"fn":"normalizeServiceLocale","args":[null,"src/a/b.ts"],"ok":"src/a/b.ts"}
+{"fn":"normalizeServiceLocale","args":[[],"😀"],"ok":"😀"}
+{"fn":"normalizeServiceLocale","args":[[],".leading"],"ok":".leading"}
+{"fn":"normalizeServiceLocale","args":["unt} item","{name} has {count} items"],"ok":"{name} has {count} items"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"ΣΊΣΥΦΟΣ"],"ok":"ΣΊΣΥΦΟΣ"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"emoji 👍🏽 mix"],"ok":"emoji 👍🏽 mix"}
+{"fn":"normalizeServiceLocale","args":[null,"😀"],"ok":"😀"}
+{"fn":"normalizeServiceLocale","args":[true,"😀"],"ok":"😀"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},":"],"ok":":"}
+{"fn":"normalizeServiceLocale","args":[true,"src/a/b.ts"],"ok":"src/a/b.ts"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},".leading"],"ok":".leading"}
+{"fn":"normalizeServiceLocale","args":[[],"src/a/b.tsstraße"],"ok":"src/a/b.tsstraße"}
+{"fn":"normalizeServiceLocale","args":[0,"abünïcödé"],"ok":"abünïcödé"}
+{"fn":"normalizeServiceLocale","args":[[],"ünïcödé"],"ok":"ünïcödé"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"straße"],"ok":"straße"}
+{"fn":"normalizeServiceLocale","args":[null,"Hello World"],"ok":"Hello World"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"line1\nline2key_name-1"],"ok":"line1\nline2key_name-1"}
+{"fn":"normalizeServiceLocale","args":[0,"  padded  tab\tseparated"],"ok":"  padded  tab\tseparated"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"  padded  "],"ok":"  padded  "}
+{"fn":"normalizeServiceLocale","args":["LINE1\nL","line1\nline2"],"ok":"line1\nline2"}
+{"fn":"normalizeServiceLocale","args":[null,"key_name-1"],"ok":"key_name-1"}
+{"fn":"normalizeServiceLocale","args":[null,"tab\tseparated"],"ok":"tab\tseparated"}
+{"fn":"normalizeServiceLocale","args":[0,"aline1\nline2"],"ok":"aline1\nline2"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"İstanbul"],"ok":"İstanbul"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"straßeline1\nline2"],"ok":"straßeline1\nline2"}
+{"fn":"normalizeServiceLocale","args":[null,"a:b:c:"],"ok":"a:b:c:"}
+{"fn":"normalizeServiceLocale","args":[true,"./x/**/*.json"],"ok":"./x/**/*.json"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"  padded  "],"ok":"  padded  "}
+{"fn":"normalizeServiceLocale","args":[true,"ΣΊΣΥΦΟΣ"],"ok":"ΣΊΣΥΦΟΣ"}
+{"fn":"normalizeServiceLocale","args":["x","hello"],"ok":"hello"}
+{"fn":"normalizeServiceLocale","args":["x","emoji 👍🏽 mix"],"ok":"emoji 👍🏽 mix"}
+{"fn":"normalizeServiceLocale","args":["x","ns:key.path"],"ok":"ns:key.path"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"a..b"],"ok":"a..b"}
+{"fn":"normalizeServiceLocale","args":["x","line1\nline2"],"ok":"line1\nline2"}
+{"fn":"normalizeServiceLocale","args":[null,"abcsrc/a/b.ts"],"ok":"abcsrc/a/b.ts"}
+{"fn":"normalizeServiceLocale","args":["x","日本語のテキスト"],"ok":"日本語のテキスト"}
+{"fn":"normalizeServiceLocale","args":[{},"ab"],"ok":"ab"}
+{"fn":"normalizeServiceLocale","args":[{},"ünïcödé"],"ok":"ünïcödé"}
+{"fn":"normalizeServiceLocale","args":[{},"HELLO"],"ok":"HELLO"}
+{"fn":"normalizeServiceLocale","args":[["a",1],{"$undefined":true}],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[[],"trailing.emoji 👍🏽 mix"],"ok":"trailing.emoji 👍🏽 mix"}
+{"fn":"normalizeServiceLocale","args":[0,"{name} has {count} items"],"ok":"{name} has {count} items"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"trailing."],"ok":"trailing."}
+{"fn":"normalizeServiceLocale","args":[[],"trailing."],"ok":"trailing."}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"ünïcödé"],"ok":"ünïcödé"}
+{"fn":"normalizeServiceLocale","args":[true,""],"ok":""}
+{"fn":"normalizeServiceLocale","args":[null,"tab\tseparatedhello world"],"ok":"tab\tseparatedhello world"}
+{"fn":"normalizeServiceLocale","args":[true,"a..bkey_name-1"],"ok":"a..bkey_name-1"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"é"],"ok":"é"}
+{"fn":"normalizeServiceLocale","args":[[],":"],"ok":":"}
+{"fn":"normalizeServiceLocale","args":[null,".leading"],"ok":".leading"}
+{"fn":"normalizeServiceLocale","args":[null,"İstanbultrailing."],"ok":"İstanbultrailing."}
+{"fn":"normalizeServiceLocale","args":[0],"ok":"en"}
+{"fn":"normalizeServiceLocale","args":[[],"src/a/b.ts"],"ok":"src/a/b.ts"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},".leadinga😀b😀c"],"ok":".leadinga😀b😀c"}
+{"fn":"normalizeServiceLocale","args":[{},"src/a/b.ts"],"ok":"src/a/b.ts"}
+{"fn":"normalizeServiceLocale","args":[true,"﻿bom"],"ok":"﻿bom"}
+{"fn":"normalizeServiceLocale","args":[["a",1],"a"],"ok":"a"}
+{"fn":"normalizeServiceLocale","args":[[],"日本語のテキスト"],"ok":"日本語のテキスト"}
+{"fn":"normalizeServiceLocale","args":[[],"tab\tseparated"],"ok":"tab\tseparated"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"key_name-1"],"ok":"key_name-1"}
+{"fn":"normalizeServiceLocale","args":[{},"./x/**/*.json"],"ok":"./x/**/*.json"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"😀"],"ok":"😀"}
+{"fn":"normalizeServiceLocale","args":[{},"{name} has {count} items"],"ok":"{name} has {count} items"}
+{"fn":"normalizeServiceLocale","args":[null,"ab"],"ok":"ab"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"trailing."],"ok":"trailing."}
+{"fn":"normalizeServiceLocale","args":[0,"ΣΊΣΥΦΟΣab"],"ok":"ΣΊΣΥΦΟΣab"}
+{"fn":"normalizeServiceLocale","args":[{},"{name} has {count} itemsa..b"],"ok":"{name} has {count} itemsa..b"}
+{"fn":"normalizeServiceLocale","args":[0,"日本語のテキスト"],"ok":"日本語のテキスト"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"é"],"ok":"é"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"Hello World"],"ok":"Hello World"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"HELLO"],"ok":"HELLO"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"aa..b"],"ok":"aa..b"}
+{"fn":"normalizeServiceLocale","args":[{"a":"b"},"ns:key.path"],"ok":"ns:key.path"}
+{"fn":"normalizeServiceLocale","args":[{},"ΣΊΣΥΦΟΣ"],"ok":"ΣΊΣΥΦΟΣ"}
+{"fn":"normalizeServiceLocale","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},"a.b.chello"],"ok":"a.b.chello"}
+{"fn":"normalizeServiceLocale","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},"a.b.chello"],"ok":"a.b.chello"}
+{"fn":"normalizeServiceLocale","args":[[3,1,2],"a.b.chello"],"ok":"a.b.chello"}
+{"fn":"normalizeServiceLocale","args":[{},"a.b.chello"],"ok":"a.b.chello"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"héllo wörld"],"ok":"héllo wörld"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"👍🏽 thumbs"],"ok":"👍🏽 thumbs"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"日本語"],"ok":"日本語"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},""],"ok":""}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"İstanbul"],"ok":"İstanbul"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"straße"],"ok":"straße"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"ılık ırmak"],"ok":"ılık ırmak"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"👨‍👩‍👧 family"],"ok":"👨‍👩‍👧 family"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"a b"],"ok":"a b"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"ΣΊΣΥΦΟΣ"],"ok":"ΣΊΣΥΦΟΣ"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"a😀b"],"ok":"a😀b"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"a²b x½ y①"],"ok":"a²b x½ y①"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"aⅠb Ⅻ"],"ok":"aⅠb Ⅻ"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"a𐐀b 𝐀bc"],"ok":"a𐐀b 𝐀bc"}
+{"fn":"normalizeServiceLocale","args":[{"a":{"b":"c"}},"कि ٣٤"],"ok":"कि ٣٤"}
+{"fn":"detectSystemServiceLocale","args":[{"a":"b"}],"ok":"en"}
+{"fn":"detectSystemServiceLocale","args":[],"ok":"en"}
+{"fn":"detectSystemServiceLocale","args":[null],"ok":"en"}
+{"fn":"detectSystemServiceLocale","args":[{"$undefined":true}],"ok":"en"}
+{"fn":"detectSystemServiceLocale","args":[[]],"ok":"en"}
+{"fn":"detectSystemServiceLocale","args":[{"a":{"b":"c"}}],"ok":"en"}
+{"fn":"detectSystemServiceLocale","args":[true],"ok":"en"}
+{"fn":"detectSystemServiceLocale","args":[["a",1]],"ok":"en"}
+{"fn":"detectSystemServiceLocale","args":["x"],"ok":"en"}
+{"fn":"detectSystemServiceLocale","args":[0],"ok":"en"}
+{"fn":"detectSystemServiceLocale","args":[{}],"ok":"en"}
+{"fn":"formatTemplate","args":[{},null],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[[],["a",1]],"ok":""}
+{"fn":"formatTemplate","args":["x",{"a":{"b":"c"}}],"ok":"x"}
+{"fn":"formatTemplate","args":[{"a":{"b":"c"}}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[{"a":{"b":"c"}},0],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[0,["a",1]],"ok":"0"}
+{"fn":"formatTemplate","args":[{},{"a":{"b":"c"}}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[null,["a",1]],"ok":""}
+{"fn":"formatTemplate","args":[["a",1],{"$undefined":true}],"ok":"a,1"}
+{"fn":"formatTemplate","args":[["a",1],{}],"ok":"a,1"}
+{"fn":"formatTemplate","args":[{},true],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[{"a":{"b":"c"}},{"a":"b"}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[{},["a",1]],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[null,{"a":{"b":"c"}}],"ok":""}
+{"fn":"formatTemplate","args":[["a",1],["a",1]],"ok":"a,1"}
+{"fn":"formatTemplate","args":[{"a":"b"},{}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[true,["a",1]],"ok":"true"}
+{"fn":"formatTemplate","args":[0,[]],"ok":"0"}
+{"fn":"formatTemplate","args":[true,{"$undefined":true}],"ok":"true"}
+{"fn":"formatTemplate","args":[{"a":"b"},{"a":"b"}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[0,"x"],"ok":"0"}
+{"fn":"formatTemplate","args":[{"a":"b"},[]],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[[],[]],"ok":""}
+{"fn":"formatTemplate","args":["x",{"$undefined":true}],"ok":"x"}
+{"fn":"formatTemplate","args":[true,{"a":"b"}],"ok":"true"}
+{"fn":"formatTemplate","args":[{"a":"b"},["a",1]],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":["x",{"a":"b"}],"ok":"x"}
+{"fn":"formatTemplate","args":[[],{}],"ok":""}
+{"fn":"formatTemplate","args":[{"a":"b"},"x"],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[[],{"a":{"b":"c"}}],"ok":""}
+{"fn":"formatTemplate","args":[[]],"ok":""}
+{"fn":"formatTemplate","args":[null,[]],"ok":""}
+{"fn":"formatTemplate","args":[null,0],"ok":""}
+{"fn":"formatTemplate","args":[null,{"$undefined":true}],"ok":""}
+{"fn":"formatTemplate","args":[null,true],"ok":""}
+{"fn":"formatTemplate","args":[true,null],"ok":"true"}
+{"fn":"formatTemplate","args":[true,{"a":{"b":"c"}}],"ok":"true"}
+{"fn":"formatTemplate","args":[0,{}],"ok":"0"}
+{"fn":"formatTemplate","args":[["a",1],{"a":{"b":"c"}}],"ok":"a,1"}
+{"fn":"formatTemplate","args":[[],true],"ok":""}
+{"fn":"formatTemplate","args":["x",[]],"ok":"x"}
+{"fn":"formatTemplate","args":["x"],"ok":"x"}
+{"fn":"formatTemplate","args":[0,0],"ok":"0"}
+{"fn":"formatTemplate","args":[null,{}],"ok":""}
+{"fn":"formatTemplate","args":[[],null],"ok":""}
+{"fn":"formatTemplate","args":[0],"ok":"0"}
+{"fn":"formatTemplate","args":[{},{"$undefined":true}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[[],{"a":"b"}],"ok":""}
+{"fn":"formatTemplate","args":[[],"x"],"ok":""}
+{"fn":"formatTemplate","args":[["a",1]],"ok":"a,1"}
+{"fn":"formatTemplate","args":[{"a":"b"},{"a":{"b":"c"}}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[0,{"a":{"b":"c"}}],"ok":"0"}
+{"fn":"formatTemplate","args":[{"a":{"b":"c"}},null],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[["a",1],{"a":"b"}],"ok":"a,1"}
+{"fn":"formatTemplate","args":[true],"ok":"true"}
+{"fn":"formatTemplate","args":[{"a":{"b":"c"}},[]],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":["x",true],"ok":"x"}
+{"fn":"formatTemplate","args":[0,null],"ok":"0"}
+{"fn":"formatTemplate","args":[["a",1],0],"ok":"a,1"}
+{"fn":"formatTemplate","args":[["a",1],null],"ok":"a,1"}
+{"fn":"formatTemplate","args":["x",["a",1]],"ok":"x"}
+{"fn":"formatTemplate","args":[["a",1],true],"ok":"a,1"}
+{"fn":"formatTemplate","args":[{}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[{},{}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":["x",0],"ok":"x"}
+{"fn":"formatTemplate","args":[["a",1],[]],"ok":"a,1"}
+{"fn":"formatTemplate","args":[{"a":{"b":"c"}},true],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[["a",1],"x"],"ok":"a,1"}
+{"fn":"formatTemplate","args":[{"a":{"b":"c"}},{}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[{"a":"b"},{"$undefined":true}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":["x",null],"ok":"x"}
+{"fn":"formatTemplate","args":[0,{"$undefined":true}],"ok":"0"}
+{"fn":"formatTemplate","args":[{"a":{"b":"c"}},{"a":{"b":"c"}}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[{},"x"],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[null],"ok":""}
+{"fn":"formatTemplate","args":[true,true],"ok":"true"}
+{"fn":"formatTemplate","args":[null,null],"ok":""}
+{"fn":"formatTemplate","args":[true,[]],"ok":"true"}
+{"fn":"formatTemplate","args":[{},0],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":["x","x"],"ok":"x"}
+{"fn":"formatTemplate","args":[{"a":{"b":"c"}},"x"],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[[],0],"ok":""}
+{"fn":"formatTemplate","args":[{},{"a":"b"}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[{"a":"b"}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[{"a":{"b":"c"}},{"$undefined":true}],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[null,{"a":"b"}],"ok":""}
+{"fn":"formatTemplate","args":[{"a":"b"},null],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[{"a":{"b":"c"}},["a",1]],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[null,"x"],"ok":""}
+{"fn":"formatTemplate","args":[{"a":"b"},true],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[0,true],"ok":"0"}
+{"fn":"formatTemplate","args":[{"a":"b"},0],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[true,{}],"ok":"true"}
+{"fn":"formatTemplate","args":[0,{"a":"b"}],"ok":"0"}
+{"fn":"formatTemplate","args":["x",{}],"ok":"x"}
+{"fn":"formatTemplate","args":[true,"x"],"ok":"true"}
+{"fn":"formatTemplate","args":[[],{"$undefined":true}],"ok":""}
+{"fn":"formatTemplate","args":[true,0],"ok":"true"}
+{"fn":"formatTemplate","args":[{},[]],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":["X","x"],"ok":"X"}
+{"fn":"formatTemplate","args":["x","X"],"ok":"x"}
+{"fn":"formatTemplate","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},null],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},null],"ok":"[object Object]"}
+{"fn":"formatTemplate","args":[[3,1,2],null],"ok":"3,1,2"}
+{"fn":"sanitizeBatchEchoText","args":[{"a":"b"}],"ok":"[object Object]"}
+{"fn":"sanitizeBatchEchoText","args":[null],"ok":""}
+{"fn":"sanitizeBatchEchoText","args":[["a",1]],"ok":"a,1"}
+{"fn":"sanitizeBatchEchoText","args":[[]],"ok":""}
+{"fn":"sanitizeBatchEchoText","args":[true],"ok":"true"}
+{"fn":"sanitizeBatchEchoText","args":[0],"ok":""}
+{"fn":"sanitizeBatchEchoText","args":[{"a":{"b":"c"}}],"ok":"[object Object]"}
+{"fn":"sanitizeBatchEchoText","args":[{}],"ok":"[object Object]"}
+{"fn":"sanitizeBatchEchoText","args":["x"],"ok":"x"}
+{"fn":"sanitizeBatchEchoText","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"ok":"[object Object]"}
+{"fn":"sanitizeBatchEchoText","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"ok":"[object Object]"}
+{"fn":"sanitizeBatchEchoText","args":[[3,1,2]],"ok":"3,1,2"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},0,false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[["a",1],{"a":{"b":"c"}},{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[["a",1],0,true],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[null,[],true],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[null,{"a":"b"},false],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},[],true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[[],{"a":{"b":"c"}},true],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[null,0,true],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[{},0,false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[[],["a",1],true],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[true,true,true],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},{"a":{"b":"c"}},false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[0,["a",1],true],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[{},0],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":["x",{},false],"error":"The \"to\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[null,{"a":"b"}],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[true,{},true],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[null,[],false],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[null,"x",true],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[null,{"a":"b"},{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[0,[],true],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[null,{"a":"b"},true],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[true,0,true],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":["x",[],true],"error":"The \"to\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[null,{"a":{"b":"c"}},false],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},["a",1],false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},{"a":"b"},true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},0,true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[["a",1],{"a":{"b":"c"}}],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[0,{}],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[true,"x",true],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[["a",1],true,true],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":["x",["a",1],true],"error":"The \"to\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[true,{"a":"b"},true],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},null,false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[[],0,true],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{},{"a":"b"},false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[0,["a",1],false],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[0,true],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[["a",1],null,true],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{},"x",true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[null,[]],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[["a",1],{},false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[[],true,false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},{"a":"b"},false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{},true,false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[0,{},false],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[["a",1],true],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":["x","x",false],"ok":false}
+{"fn":"isPathInsideRoot","args":[["a",1],"x",false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{},[],false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},true,false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[true,{},false],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[{},{"a":{"b":"c"}},{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[0,{"a":{"b":"c"}},false],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[true,{},{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[[],{"a":{"b":"c"}},false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[[],[],false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[true,[],true],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":["x",{"a":"b"},true],"error":"The \"to\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{},{"a":"b"},{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{},"x",{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[[],["a",1],{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{},["a",1]],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{},{},false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[[],true,true],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[null,{"a":{"b":"c"}},true],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[{},"x",false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[0,0,false],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},["a",1],{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[0,0,true],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[["a",1],0,false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{},["a",1],false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[null,null,true],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[true,{"a":{"b":"c"}},false],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":["x",true,true],"error":"The \"to\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[0,{"a":"b"},true],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[[],"x",{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":["x",0,false],"error":"The \"to\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},{"a":{"b":"c"}}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":["x",{},true],"error":"The \"to\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},0,{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[true,["a",1],false],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},"x",true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},{"a":{"b":"c"}},true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{},{"a":"b"},true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[null,"x",false],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[{},{},true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[null,true,true],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[0,{"a":"b"},false],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[0,true,false],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[0,"x",false],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[0,["a",1],{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[[],{"a":"b"},true],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},{}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[0,{},true],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[["a",1],"x",true],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[true,["a",1],true],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[0,[]],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},{"a":{"b":"c"}},false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[["a",1],{"a":{"b":"c"}},true],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{},{"a":"b"}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":["x",{"a":{"b":"c"}},true],"error":"The \"to\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[null,["a",1],{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},[],true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[["a",1],["a",1],false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},null,true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[true,null,false],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},null],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},true,{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[true,null,true],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[null,{},false],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[[],["a",1]],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[0,null,true],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[{},[],{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":["x",null,true],"error":"The \"to\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[0,true,{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[[],{"a":"b"},{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[true,[],false],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[["a",1],true,false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},{"a":{"b":"c"}},{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{},{"a":{"b":"c"}},true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},{},false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[["a",1],{"a":{"b":"c"}},false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},"x",false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{},null,true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[0,"x",{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},true,true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},true,false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":["x",["a",1],false],"error":"The \"to\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},"x",true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[true,[]],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[true,"x",false],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},{},true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[true,null],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[null,[],{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},{},false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},{},true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[null,0,{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[null,["a",1],true],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[{},["a",1],true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},[]],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[[],null,false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[true,0,{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[{},true,true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[[],null],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},["a",1],false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":["x",null,false],"error":"The \"to\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[["a",1],null,false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[null,true,false],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":["x","x",true],"ok":true}
+{"fn":"isPathInsideRoot","args":["x",{"a":{"b":"c"}}],"error":"The \"to\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[null,true],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[{},null],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[[],{},false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":["x",0,true],"error":"The \"to\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[[],"x",false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{},[],true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},[],false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[0,"x",true],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[null,null,false],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},[]],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},{"a":"b"},true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[null,true,{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[[],0,false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[null,{}],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[null,["a",1]],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[true,{"a":{"b":"c"}},{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[true,0],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[0,{"a":{"b":"c"}},true],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},true,{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},["a",1]],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":["x",{"a":"b"}],"error":"The \"to\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{},{"a":{"b":"c"}},false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{},"x"],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{},null,false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[["a",1],{"a":"b"},false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":["x",["a",1],{"$undefined":true}],"error":"The \"to\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[0,true,true],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[0,[],false],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[[],"x",true],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},"x",{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},null,true],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{},["a",1],{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[["a",1],{"a":"b"},{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},0],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},["a",1],{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[["a",1],[],{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[true,true,false],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},{"a":"b"},false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[0,[],{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":[0,0,{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":["x",{"a":"b"},{"$undefined":true}],"error":"The \"to\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[true,0,false],"error":"The \"from\" argument must be of type string. Received type boolean (true)"}
+{"fn":"isPathInsideRoot","args":[{},0,{"$undefined":true}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":{"b":"c"}},{}],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[null,["a",1],false],"error":"The \"from\" argument must be of type string. Received null"}
+{"fn":"isPathInsideRoot","args":[0,null,false],"error":"The \"from\" argument must be of type string. Received type number (0)"}
+{"fn":"isPathInsideRoot","args":["x",{"a":{"b":"c"}},{"$undefined":true}],"error":"The \"to\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},0,false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},0,false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[[3,1,2],0,false],"error":"The \"from\" argument must be of type string. Received an instance of Array"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isPathInsideRoot","args":[{"a":"b"},[3,1,2],false],"error":"The \"from\" argument must be of type string. Received an instance of Object"}
+{"fn":"isSafeManagedRelPath","args":[[],[]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{},0],"ok":false}
+{"fn":"isSafeManagedRelPath","args":["x",{"a":{"b":"c"}}],"ok":true}
+{"fn":"isSafeManagedRelPath","args":["x",null],"error":"Cannot read properties of null (reading 'allowTrailingSlash')"}
+{"fn":"isSafeManagedRelPath","args":[["a",1],["a",1]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[null,null],"error":"Cannot read properties of null (reading 'allowTrailingSlash')"}
+{"fn":"isSafeManagedRelPath","args":[true,{"a":{"b":"c"}}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[true,[]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[0,{}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[null,"x"],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{},{}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[0,["a",1]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[null,{"$undefined":true}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[true,"x"],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[["a",1]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[[],{}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":["x",{}],"ok":true}
+{"fn":"isSafeManagedRelPath","args":[[],{"$undefined":true}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[0,{"a":{"b":"c"}}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[[],["a",1]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[[],"x"],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{},{"a":{"b":"c"}}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":["x",[]],"ok":true}
+{"fn":"isSafeManagedRelPath","args":[null,true],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":"b"},{"$undefined":true}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[["a",1],{"$undefined":true}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[true,{"a":"b"}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{},{"a":"b"}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[["a",1],"x"],"ok":false}
+{"fn":"isSafeManagedRelPath","args":["x","x"],"ok":true}
+{"fn":"isSafeManagedRelPath","args":[null,{}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[[]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":"b"},{"a":"b"}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":"b"},{"a":{"b":"c"}}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":{"b":"c"}},{}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":["x",["a",1]],"ok":true}
+{"fn":"isSafeManagedRelPath","args":[{"a":{"b":"c"}},{"$undefined":true}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[[],null],"error":"Cannot read properties of null (reading 'allowTrailingSlash')"}
+{"fn":"isSafeManagedRelPath","args":["x",true],"ok":true}
+{"fn":"isSafeManagedRelPath","args":[["a",1],{"a":"b"}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[null,["a",1]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[null,{"a":{"b":"c"}}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":"b"},true],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[[],{"a":{"b":"c"}}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":{"b":"c"}},"x"],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[0,{"a":"b"}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":{"b":"c"}},[]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[["a",1],[]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[null,0],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":{"b":"c"}},{"a":{"b":"c"}}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[0,0],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{},true],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{},["a",1]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{},null],"error":"Cannot read properties of null (reading 'allowTrailingSlash')"}
+{"fn":"isSafeManagedRelPath","args":[{"a":{"b":"c"}}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[["a",1],true],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":"b"},{}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[0,{"$undefined":true}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[["a",1],null],"error":"Cannot read properties of null (reading 'allowTrailingSlash')"}
+{"fn":"isSafeManagedRelPath","args":[{"a":{"b":"c"}},true],"ok":false}
+{"fn":"isSafeManagedRelPath","args":["x",{"a":"b"}],"ok":true}
+{"fn":"isSafeManagedRelPath","args":[{"a":"b"},0],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[0],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[true,{"$undefined":true}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":"b"},[]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{},[]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":["x",{"$undefined":true}],"ok":true}
+{"fn":"isSafeManagedRelPath","args":[null,[]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[true,true],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{},"x"],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":{"b":"c"}},{"a":"b"}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[true,0],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[null,{"a":"b"}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{},{"$undefined":true}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":"b"},"x"],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[true,["a",1]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":"b"},null],"error":"Cannot read properties of null (reading 'allowTrailingSlash')"}
+{"fn":"isSafeManagedRelPath","args":[true],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":{"b":"c"}},0],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[0,"x"],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[["a",1],{"a":{"b":"c"}}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":{"b":"c"}},["a",1]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[["a",1],0],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[null],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":{"b":"c"}},null],"error":"Cannot read properties of null (reading 'allowTrailingSlash')"}
+{"fn":"isSafeManagedRelPath","args":[0,[]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[true,{}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":["x",0],"ok":true}
+{"fn":"isSafeManagedRelPath","args":["x"],"ok":true}
+{"fn":"isSafeManagedRelPath","args":[[],{"a":"b"}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"a":"b"},["a",1]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[true,null],"error":"Cannot read properties of null (reading 'allowTrailingSlash')"}
+{"fn":"isSafeManagedRelPath","args":[[],0],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[0,true],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[0,null],"error":"Cannot read properties of null (reading 'allowTrailingSlash')"}
+{"fn":"isSafeManagedRelPath","args":[{"a":"b"}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[["a",1],{}],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[[],true],"ok":false}
+{"fn":"isSafeManagedRelPath","args":["X","x"],"ok":true}
+{"fn":"isSafeManagedRelPath","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},[]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},[]],"ok":false}
+{"fn":"isSafeManagedRelPath","args":[[3,1,2],[]],"ok":false}
+{"fn":"shouldExcludeSyncRelPath","args":["x"],"ok":false}
+{"fn":"shouldExcludeSyncRelPath","args":[{}],"ok":true}
+{"fn":"shouldExcludeSyncRelPath","args":[[]],"ok":true}
+{"fn":"shouldExcludeSyncRelPath","args":[true],"ok":true}
+{"fn":"shouldExcludeSyncRelPath","args":[0],"ok":true}
+{"fn":"shouldExcludeSyncRelPath","args":[null],"ok":true}
+{"fn":"shouldExcludeSyncRelPath","args":[["a",1]],"ok":true}
+{"fn":"shouldExcludeSyncRelPath","args":[{"a":{"b":"c"}}],"ok":true}
+{"fn":"shouldExcludeSyncRelPath","args":[{"a":"b"}],"ok":true}
+{"fn":"shouldExcludeSyncRelPath","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"ok":true}
+{"fn":"shouldExcludeSyncRelPath","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"ok":true}
+{"fn":"shouldExcludeSyncRelPath","args":[[3,1,2]],"ok":true}
+{"fn":"hasHiddenPathSegment","args":[0],"ok":false}
+{"fn":"hasHiddenPathSegment","args":[[]],"ok":false}
+{"fn":"hasHiddenPathSegment","args":[["a",1]],"ok":false}
+{"fn":"hasHiddenPathSegment","args":[{"a":"b"}],"ok":false}
+{"fn":"hasHiddenPathSegment","args":[null],"ok":false}
+{"fn":"hasHiddenPathSegment","args":[{}],"ok":false}
+{"fn":"hasHiddenPathSegment","args":["x"],"ok":false}
+{"fn":"hasHiddenPathSegment","args":[true],"ok":false}
+{"fn":"hasHiddenPathSegment","args":[{"a":{"b":"c"}}],"ok":false}
+{"fn":"hasHiddenPathSegment","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"ok":false}
+{"fn":"hasHiddenPathSegment","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"ok":false}
+{"fn":"hasHiddenPathSegment","args":[[3,1,2]],"ok":false}
+{"fn":"normalizeSyncSubdirs","args":[[],null],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[null],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[["a",1],"x"],"ok":["a"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":{"b":"c"}},{"a":{"b":"c"}}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{},{"$undefined":true}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":["x",0],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":{"b":"c"}},"x"],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[true,["a",1]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":"b"},{"a":"b"}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":{"b":"c"}}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[0,["a",1]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":{"b":"c"}},null],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":["x",["a",1]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[0,"x"],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[["a",1]],"ok":["a"]}
+{"fn":"normalizeSyncSubdirs","args":[[],{"a":{"b":"c"}}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[["a",1],[]],"ok":["a"]}
+{"fn":"normalizeSyncSubdirs","args":[[],"x"],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":{"b":"c"}},{}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[true,null],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[null,true],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":{"b":"c"}},true],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":"b"},["a",1]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{},0],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":["x","x"],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{},[]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":"b"},[]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":["x",true],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[true],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[0,[]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":{"b":"c"}},["a",1]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":["x",{"a":"b"}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":"b"},{"a":{"b":"c"}}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[null,{}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{},true],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":"b"},0],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{},["a",1]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[[],[]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[[],{}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":"b"},true],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{},{}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[["a",1],["a",1]],"ok":["a"]}
+{"fn":"normalizeSyncSubdirs","args":[[],0],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[null,0],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[0,{"a":{"b":"c"}}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":"b"},"x"],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":{"b":"c"}},0],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[[]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[["a",1],true],"ok":["a"]}
+{"fn":"normalizeSyncSubdirs","args":[{}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[["a",1],0],"ok":["a"]}
+{"fn":"normalizeSyncSubdirs","args":["x"],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[[],{"$undefined":true}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":["x",null],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[[],true],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[0,{}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[0],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[null,{"$undefined":true}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[[],["a",1]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":["x",{"a":{"b":"c"}}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[null,{"a":{"b":"c"}}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[0,null],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":["x",{}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[null,"x"],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[["a",1],null],"ok":["a"]}
+{"fn":"normalizeSyncSubdirs","args":[{},{"a":"b"}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[true,{"a":"b"}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[null,["a",1]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":"b"}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":["X","x"],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[["a",1],{}],"ok":["a"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":"b"},{}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[null,{"a":"b"}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[true,true],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[0,0],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":{"b":"c"}},[]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[["a",1],{"a":{"b":"c"}}],"ok":["a"]}
+{"fn":"normalizeSyncSubdirs","args":[0,{"a":"b"}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[true,0],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[[],{"a":"b"}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":{"b":"c"}},{"a":"b"}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[0,true],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{},"x"],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[["a",1],{"a":"b"}],"ok":["a"]}
+{"fn":"normalizeSyncSubdirs","args":[{},{"a":{"b":"c"}}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":["x",[]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[true,{}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[null,null],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[true,"x"],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":"b"},null],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[null,[]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[["a",1],{"$undefined":true}],"ok":["a"]}
+{"fn":"normalizeSyncSubdirs","args":[true,{"a":{"b":"c"}}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{},null],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[true,{"$undefined":true}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":"b"},{"$undefined":true}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"a":{"b":"c"}},{"$undefined":true}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[0,{"$undefined":true}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":["x","X"],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":["x",{"$undefined":true}],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[true,[]],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},null],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},null],"ok":["assets","src","vendor","sidecars"]}
+{"fn":"normalizeSyncSubdirs","args":[[3,1,2],null],"ok":[]}

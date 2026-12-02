@@ -1,0 +1,4 @@
+bin.name = "probe-host-compat"
+args = ["--snapshot", "workbench/replica.html", "--json"]
+status.code = 1
+fs.sandbox = true

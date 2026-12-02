@@ -1,0 +1,1 @@
+用法: node scripts/probe-host-compat.mjs --snapshot <htmlPath> [--json] [--strict-all] | --live [--json] [--port <n>]

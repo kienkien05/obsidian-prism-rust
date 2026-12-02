@@ -1831,14 +1831,12 @@
     if (isFn(syncChrome)) syncChrome(doc, runGuardedMut);
     const lang = getLang();
     const ui = uiText(lang);
-    const targetTitles = ['Appearance', '外观', '外觀', '外観', '외관', '모양', 'Apariencia', 'Apparence', 'Darstellung', 'Erscheinungsbild'];
+    const targetTitles = 'Appearance|外观|外觀|外観|외관|모양|Apariencia|Aspecto|Apparence|Darstellung|Erscheinungsbild|Görünüm|Aspetto|Aparência|Внешний вид|Wygląd|Weergave|Vzhled|Giao diện|Tampilan'.split('|');
     let panel = null;
     for (const h2 of doc.querySelectorAll('[role="dialog"] h2')) {
-      if (targetTitles.includes((h2.textContent || '').trim())) {
-        panel = h2.closest('div.p-6') || h2.parentElement?.parentElement;
-        if (panel) break;
-      }
+      if (targetTitles.includes((h2.textContent || '').trim())) { panel = h2.closest('div.p-6') || h2.parentElement?.parentElement; if (panel) break; }
     }
+    if (!panel) for (const d of doc.querySelectorAll('[role="dialog"]')) { const c = Array.from(d.querySelectorAll('div.p-6')).find((p) => !p.hidden); if (c?.querySelector?.('#ag-cs-settings-sec')) { panel = c; break; } const ht = (c?.querySelector?.('h2')?.textContent || '').trim(); if (c && !/^(?:general|account|editor|agent|browser|privacy|notifications?|shortcuts?|keybindings?|mcp|通用|一般|账号|帳號)$/i.test(ht) && (Array.from(d.querySelector('[data-ag-cs-settings-nav="1"],nav,aside')?.querySelectorAll('button,[role="tab"]') || []).findIndex((b) => b.getAttribute('data-ag-cs-settings-active') === '1' || b.getAttribute('aria-selected') === 'true') === 1 || c.querySelector('[data-testid*="theme" i],select.agy-select-trigger'))) { panel = c; break; } }
     if (!panel) return;
     if (!isFn(syncChrome)) {
       const dlg = panel.closest?.('[role="dialog"]');

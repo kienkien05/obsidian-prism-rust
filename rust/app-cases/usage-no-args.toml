@@ -1,0 +1,4 @@
+bin.name = "probe-host-compat"
+args = []
+status.code = 1
+fs.sandbox = true

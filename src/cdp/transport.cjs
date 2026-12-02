@@ -1,3 +1,9 @@
+// >>> rust-anything: cdp-rs is on. `rust-anything disable ../../rust/cdp-rs` removes this block.
+// @ts-ignore
+const __rustAnything_cdp_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_CDP !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/cdp-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_cdp_rs) { isEligibleTarget = __rustAnything_cdp_rs.isEligibleTarget; redactSensitiveUrl = __rustAnything_cdp_rs.redactSensitiveUrl; isSwarmSidecarUrl = __rustAnything_cdp_rs.isSwarmSidecarUrl }
+// <<< rust-anything: cdp-rs
 // Chrome DevTools Protocol (CDP) WebSocket 会话与目标过滤传输层（零内部依赖）
 'use strict';
 

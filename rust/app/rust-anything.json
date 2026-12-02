@@ -1,0 +1,6 @@
+{
+  "schema": "rust-anything/front-door@1",
+  "name": "probe-host-compat",
+  "commands": [],
+  "units": []
+}

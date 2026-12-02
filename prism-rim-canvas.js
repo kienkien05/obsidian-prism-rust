@@ -51,7 +51,7 @@
     onPointerActivity, onComposerRimUpdate,
   }) {
     const ptr = { x: -9999, y: -9999 };
-    let prismRaf = 0, idleT = 0, gapT = 0, drawAt = 0, pDirty = true, cacheAt = 0, rectAt = 0;
+    let prismRaf = 0, idleT = 0, gapT = 0, drawAt = 0, pDirty = true, cacheAt = 0, rectAt = 0, lastScrollAt = -99;
     let pBoxes = [], orchE = null, boxRo = null, spIoI = null, cSig = '0';
     const obsSet = new Set(), trkCvs = new Set(), spObs = new Set(), spVis = new Map(), spOn = new Set();
 
@@ -523,7 +523,7 @@
         return;
       }
       const now = typeof rafNow === 'number' && rafNow > 0 ? rafNow : performance.now();
-      const minGap = mx(0, Number(getMinFrameGapMs?.() ?? 0) || 0);
+      const minGap = mx(0, Number(getMinFrameGapMs?.() ?? 0) || 0, busOf()?.isStreaming?.() ? 32 : 0);
       if (minGap > 0 && drawAt > 0 && now - drawAt < minGap) {
         if (isFn(G.setTimeout)) { if (!gapT) gapT = setTimeout(() => { gapT = 0; if (!isDestroyed() && canDraw()) schedRaf(); }, mx(1, Math.ceil(minGap - (now - drawAt)))); }
         else schedRaf();
@@ -611,14 +611,16 @@
       if (isDestroyed()) return;
       const t = ev?.target, d = getDoc(), w = winOf(d);
       if (!isRootT(t, d, w) && !pBoxes.some((e) => ancOf(t, e?.box)) && !ancOf(t, orchE?.box)) return;
-      rectAt = 0;
+      const now = performance.now();
+      if (now - lastScrollAt >= 0 && now - lastScrollAt < 32) return;
+      lastScrollAt = now; rectAt = 0;
       if (canDraw()) { const bus = busOf(); if ((pBoxes.length || orchE) && bus?.measure) bus.measure('rim:rects', syncBusRects); schedRaf(); }
     };
     const onAnimEnd = (ev) => {
       if (ev?.type === 'transitionend' && /color|opacity|shadow|fill|stroke|filter|outline/i.test(ev.propertyName || '')) return;
       const t = !isDestroyed() && ev?.target, d = getDoc();
       if (isRootT(t, d, null) || (t.nodeType !== undefined && t.nodeType !== 1)) return;
-      const hit = (b) => !!(b && (b === t || ancOf(t, b) || ancOf(b, t)));
+      const hit = (b) => !!(b && (b === t || ancOf(t, b)));
       if (!pBoxes.some((e) => hit(e?.box)) && !hit(orchE?.box)) return;
       rectAt = 0; pDirty = true; wake();
     };
@@ -668,18 +670,21 @@
     };
 
     const markDirty = (deferRaf) => {
-      pDirty = true; sbT = null; sbAt = 0; rstBr();
       if (isDestroyed()) return;
-      if (deferRaf && prismRaf) { clrRaf(); schedRaf(); }
+      sbT = null; sbAt = 0;
+      const prevSpN = spOn.size;
+      if (deferRaf) { pDirty = true; rstBr(); if (prismRaf) { clrRaf(); schedRaf(); } }
       syncSp(0);
+      const spChg = spOn.size !== prevSpN;
       runGuardedMut(() => {
         prOrp(false);
         if (!isRimOn()) return offRim();
+        let hasNew = false;
         if (!deferRaf && canDraw()) {
-          let hasNew = false;
           for (const box of qsa(`[${PB}="1"]`)) if (!dis(box) && ga(box, CV_A) !== '1') { ensureCv(box); hasNew = true; }
-          if (hasNew) { rectAt = 0; drawAt = 0; schedRaf(); }
+          if (hasNew) { pDirty = true; rectAt = 0; drawAt = 0; schedRaf(); }
         }
+        if (spChg || !pBoxes.length || pBoxes.some((e) => dis(e.box) || ga(e.box, PB) !== '1')) pDirty = true;
       });
     };
 

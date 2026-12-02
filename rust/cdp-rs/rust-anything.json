@@ -1,0 +1,109 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/cdp/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "cdp-rs",
+  "exports": [
+    {
+      "name": "isEligibleTarget",
+      "file": "src/cdp/transport.cjs",
+      "line": 4,
+      "params": [
+        {
+          "name": "target",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "redactSensitiveUrl",
+      "file": "src/cdp/transport.cjs",
+      "line": 47,
+      "params": [
+        {
+          "name": "rawUrl",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isSwarmSidecarUrl",
+      "file": "src/cdp/transport.cjs",
+      "line": 54,
+      "params": [
+        {
+          "name": "rawUrl",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "removePartitionsBinding",
+      "file": "src/cdp/partitions-binding.cjs",
+      "line": 8,
+      "reason": "operates on live CdpSession object"
+    },
+    {
+      "name": "ensurePartitionsBinding",
+      "file": "src/cdp/partitions-binding.cjs",
+      "line": 14,
+      "reason": "operates on live CdpSession object"
+    },
+    {
+      "name": "resolveTrustedPeerContextId",
+      "file": "src/cdp/partitions-binding.cjs",
+      "line": 37,
+      "reason": "checks `instanceof`: class identity does not survive the bridge"
+    },
+    {
+      "name": "handlePartitionsBindingCall",
+      "file": "src/cdp/partitions-binding.cjs",
+      "line": 55,
+      "reason": "operates on live CdpSession and closures"
+    },
+    {
+      "name": "listPages",
+      "file": "src/cdp/transport.cjs",
+      "line": 72,
+      "reason": "live HTTP fetch to 127.0.0.1 CDP"
+    },
+    {
+      "name": "listSwarmTargets",
+      "file": "src/cdp/transport.cjs",
+      "line": 80,
+      "reason": "live HTTP fetch to 127.0.0.1 CDP"
+    },
+    {
+      "name": "getBrowserWsUrl",
+      "file": "src/cdp/transport.cjs",
+      "line": 98,
+      "reason": "live HTTP fetch to 127.0.0.1 CDP"
+    }
+  ]
+}

@@ -1,3 +1,9 @@
+// >>> rust-anything: compiler-rs is on. `rust-anything disable ../../rust/compiler-rs` removes this block.
+// @ts-ignore
+const __rustAnything_compiler_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_COMPILER !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/compiler-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_compiler_rs) { isIdChar = __rustAnything_compiler_rs.isIdChar; needsSpace = __rustAnything_compiler_rs.needsSpace }
+// <<< rust-anything: compiler-rs
 // 零依赖 JS 词法扫描器、保护字集合与短标识符生成器
 'use strict';
 

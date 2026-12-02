@@ -1,3 +1,9 @@
+// >>> rust-anything: utils-rs is on. `rust-anything disable ../../rust/utils-rs` removes this block.
+// @ts-ignore
+const __rustAnything_utils_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_UTILS !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/utils-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_utils_rs) { sanitizeBatchEchoText = __rustAnything_utils_rs.sanitizeBatchEchoText }
+// <<< rust-anything: utils-rs
 // 存储守卫、遥测与离线无损归档 9 语面向用户消息词典（L0 纯 CJS，合并 CLI 词典，单文件严格 <= 40 KB）
 'use strict';
 

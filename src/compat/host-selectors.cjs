@@ -1,3 +1,9 @@
+// >>> rust-anything: compat-rs is on. `rust-anything disable ../../rust/compat-rs` removes this block.
+// @ts-ignore
+const __rustAnything_compat_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_COMPAT !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/compat-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_compat_rs) { buildLiveProbeExpression = __rustAnything_compat_rs.buildLiveProbeExpression }
+// <<< rust-anything: compat-rs
 // Antigravity 宿主 UI 弹性选择器契约注册表（L0 纯数据与只读求值叶子模块，0 副作用、0 外部依赖）
 'use strict';
 

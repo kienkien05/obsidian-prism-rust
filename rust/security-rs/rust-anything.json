@@ -1,0 +1,235 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/security/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "security-rs",
+  "exports": [
+    {
+      "name": "parseIpv4Octets",
+      "file": "src/security/net-guard.mjs",
+      "line": 12,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isBlockedCloudOrUnspecifiedIpv4",
+      "file": "src/security/net-guard.mjs",
+      "line": 25,
+      "params": [
+        {
+          "name": "a",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "b",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "c",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "d",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isPrivateOrLoopbackIpv4",
+      "file": "src/security/net-guard.mjs",
+      "line": 33,
+      "params": [
+        {
+          "name": "a",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "b",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "c",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "d",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseIpv6Hextets",
+      "file": "src/security/net-guard.mjs",
+      "line": 44,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isExplicitLoopbackHost",
+      "file": "src/security/net-guard.mjs",
+      "line": 109,
+      "params": [
+        {
+          "name": "rawHost",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isBlockedSsrfHost",
+      "file": "src/security/net-guard.mjs",
+      "line": 126,
+      "params": [
+        {
+          "name": "rawHost",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isPrivateOrReservedIp",
+      "file": "src/security/net-guard.mjs",
+      "line": 163,
+      "params": [
+        {
+          "name": "rawIp",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolveWindowsWatcherExePath",
+      "file": "src/security/win-picker.mjs",
+      "line": 25,
+      "params": [
+        {
+          "name": "opts",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "decodeBase64Utf8Path",
+      "file": "src/security/win-picker.mjs",
+      "line": 56,
+      "params": [
+        {
+          "name": "rawStdout",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "verifyOutboundUrlSafety",
+      "file": "src/security/net-guard.mjs",
+      "line": 193,
+      "reason": "async DNS callback function"
+    },
+    {
+      "name": "assertNoSymlink",
+      "file": "src/security/net-guard.mjs",
+      "line": 267,
+      "reason": "native fs path guard ported directly in rust/app"
+    },
+    {
+      "name": "atomicWriteFileExclusiveSync",
+      "file": "src/security/net-guard.mjs",
+      "line": 295,
+      "reason": "Node fs mode assertion crashes synthetic fuzzer"
+    },
+    {
+      "name": "atomicWriteFileExclusiveAsync",
+      "file": "src/security/net-guard.mjs",
+      "line": 328,
+      "reason": "async fs write ported directly in rust/app"
+    }
+  ]
+}

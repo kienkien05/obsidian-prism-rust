@@ -1,3 +1,9 @@
+// >>> rust-anything: platform-rs is on. `rust-anything disable ../../rust/platform-rs` removes this block.
+// @ts-ignore
+const __rustAnything_platform_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_PLATFORM !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/platform-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_platform_rs) { parseRegQueryValue = __rustAnything_platform_rs.parseRegQueryValue }
+// <<< rust-anything: platform-rs
 // 纯 Node MS-SHLLINK (.lnk) 二进制编解码与 Windows 快捷方式无损读写器（仅缓存只读 reg.exe 解析重定向桌面）
 'use strict';
 

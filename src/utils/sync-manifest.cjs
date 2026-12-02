@@ -1,3 +1,9 @@
+// >>> rust-anything: utils-rs is on. `rust-anything disable ../../rust/utils-rs` removes this block.
+// @ts-ignore
+const __rustAnything_utils_rs = ((p) => p && p.env.RUST_ANYTHING_MODE !== 'old' && p.env.RUST_ANYTHING_UNIT_UTILS !== 'original' && (() => { try { const m = p.getBuiltinModule('node:module'); const at = p.getBuiltinModule('node:path').join(__dirname, "../../rust/utils-rs/index.cjs"); return m.createRequire(at)(at) } catch (e) { if (p.env.RUST_ANYTHING_MODE === 'new') throw e } })())(globalThis.process)
+// @ts-ignore
+if (__rustAnything_utils_rs) { isPathInsideRoot = __rustAnything_utils_rs.isPathInsideRoot; isSafeManagedRelPath = __rustAnything_utils_rs.isSafeManagedRelPath; shouldExcludeSyncRelPath = __rustAnything_utils_rs.shouldExcludeSyncRelPath; hasHiddenPathSegment = __rustAnything_utils_rs.hasHiddenPathSegment; normalizeSyncSubdirs = __rustAnything_utils_rs.normalizeSyncSubdirs }
+// <<< rust-anything: utils-rs
 // 受管同步路径安全校验、排除规则、顶层同步目录清单与运行期子目录枚举单一真相源（L0，零内部依赖）
 'use strict';
 
