@@ -620,7 +620,7 @@
       if (ev?.type === 'transitionend' && /color|opacity|shadow|fill|stroke|filter|outline/i.test(ev.propertyName || '')) return;
       const t = !isDestroyed() && ev?.target, d = getDoc();
       if (isRootT(t, d, null) || (t.nodeType !== undefined && t.nodeType !== 1)) return;
-      const hit = (b) => !!(b && (b === t || ancOf(t, b)));
+      const hit = (b) => !!(b && (b === t || ancOf(t, b) || (ev?.type === 'transitionend' && ancOf(b, t))));
       if (!pBoxes.some((e) => hit(e?.box)) && !hit(orchE?.box)) return;
       rectAt = 0; pDirty = true; wake();
     };
@@ -670,21 +670,18 @@
     };
 
     const markDirty = (deferRaf) => {
+      pDirty = true; sbT = null; sbAt = 0; rstBr();
       if (isDestroyed()) return;
-      sbT = null; sbAt = 0;
-      const prevSpN = spOn.size;
-      if (deferRaf) { pDirty = true; rstBr(); if (prismRaf) { clrRaf(); schedRaf(); } }
+      if (deferRaf && prismRaf) { clrRaf(); schedRaf(); }
       syncSp(0);
-      const spChg = spOn.size !== prevSpN;
       runGuardedMut(() => {
         prOrp(false);
         if (!isRimOn()) return offRim();
-        let hasNew = false;
         if (!deferRaf && canDraw()) {
+          let hasNew = false;
           for (const box of qsa(`[${PB}="1"]`)) if (!dis(box) && ga(box, CV_A) !== '1') { ensureCv(box); hasNew = true; }
-          if (hasNew) { pDirty = true; rectAt = 0; drawAt = 0; schedRaf(); }
+          if (hasNew) { rectAt = 0; drawAt = 0; schedRaf(); }
         }
-        if (spChg || !pBoxes.length || pBoxes.some((e) => dis(e.box) || ga(e.box, PB) !== '1')) pDirty = true;
       });
     };
 
