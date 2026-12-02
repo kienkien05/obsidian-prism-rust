@@ -26,7 +26,7 @@
     "thought-translator"
   ],
   "scripts": {
-    "test": "node --test test/*.test.mjs test/gates/*.test.mjs",
+    "test": "node --test --test-concurrency=4 test/*.test.mjs test/gates/*.test.mjs",
     "test:gates": "node scripts/run-tests.mjs --gates",
     "test:fast": "node scripts/run-tests.mjs --fast",
     "version:check": "node scripts/bump-version.mjs --check",
